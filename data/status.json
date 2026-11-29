@@ -1,26 +1,10 @@
 {
-  "last_update": "2026-11-28T18:41:22.526348",
-  "total": 43,
+  "last_update": "2026-11-29T00:00:16.754665",
+  "total": 59,
   "up": 0,
-  "down": 43,
+  "down": 59,
   "results": {
-    "172.64.154.113": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "108.159.247.2": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "48.102.202.183": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.155.209": {
+    "188.114.99.0": {
       "status": "down",
       "rtt_ms": null
     },
@@ -28,87 +12,11 @@
       "status": "down",
       "rtt_ms": null
     },
-    "8.6.112.4": {
+    "qqq.99944444.xyz": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.24.197.20": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.0.89": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.5.134": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.154.211": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ee-b1.prosetupvideo.shop": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.148.244": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "still-bar-5702.vpnetwork3567.workers.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "guessable-turnpikes.cdn-content.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ee.prosetupvideo.shop": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "bulgaria.astroapps.io": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "italy.astroapps.io": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "leviko-us4350.shopingggg.ir": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ggssstreaming.ru": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "8.47.69.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "8.6.112.86": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "31.77.13.166": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.194.66.30": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.26.12.31": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.75.172": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.66.177": {
+    "108.159.247.2": {
       "status": "down",
       "rtt_ms": null
     },
@@ -116,15 +24,23 @@
       "status": "down",
       "rtt_ms": null
     },
+    "8.6.112.86": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "141.193.213.20": {
+      "status": "down",
+      "rtt_ms": null
+    },
     "188.114.96.6": {
       "status": "down",
       "rtt_ms": null
     },
-    "108.158.198.2": {
+    "104.26.12.54": {
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.99.0": {
+    "bulgaria.astroapps.io": {
       "status": "down",
       "rtt_ms": null
     },
@@ -132,31 +48,31 @@
       "status": "down",
       "rtt_ms": null
     },
-    "104.24.196.20": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "bitter-math-4364.vpnetwork3567.workers.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "91.92.47.57": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "kuruish.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "belgium.astroapps.io": {
       "status": "down",
       "rtt_ms": null
     },
-    "id1vpn.jagoanip.my.id": {
+    "sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "d.as2-0.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ddddddd.260920-1.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ss.260920-3.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
@@ -164,7 +80,91 @@
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.149.244": {
+    "rrrrr.r0-4.cc.cd": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.62.113": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.24.197.20": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.20.69": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.68.157": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.70.206": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.24.196.20": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.12.31": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.68.231": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "hongkong.astroapps.io": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "italy.astroapps.io": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.13.54": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "bb.1111-08.ccwu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "8.6.112.4": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.6": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cf.cnno.de": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "s.22299999.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "sssss.444411111.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.193.69.87": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.0.89": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "rr.r0-4.cc.cd": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ee.prosetupvideo.shop": {
       "status": "down",
       "rtt_ms": null
     },
@@ -172,7 +172,71 @@
       "status": "down",
       "rtt_ms": null
     },
-    "leviko-us6278.shopingggg.ir": {
+    "172.67.66.177": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.13.31": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "xinnusvpn.duckdns.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "leviko-us4350.shopingggg.ir": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.40.229": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "8.47.69.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "dd.260920-1.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cf.090227.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.6.134": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.75.172": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.5.134": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "r.r0-4.cc.cd": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ddddddd.r0-6.cc.cd": {
       "status": "down",
       "rtt_ms": null
     }
