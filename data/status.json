@@ -1,254 +1,18 @@
 {
-  "last_update": "2026-11-29T06:01:45.784649",
-  "total": 78,
+  "last_update": "2026-11-29T15:27:32.735686",
+  "total": 48,
   "up": 0,
-  "down": 78,
+  "down": 48,
   "results": {
-    "172.67.68.157": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.88.98": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.28.234": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.5.134": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.3": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "64.6.65.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "212.113.112.239": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.20.69": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.24.225.89": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.177.146": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.249.92": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "8.6.112.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.21.69": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.96.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cloudflare.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "singapore.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "6izx53eiuuzs.sandy-canyon-9143.workers.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "epam.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "14f7f5f0.mrbl69black.pages.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "wangcai.cf.877774.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.27.56.173": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.254.201": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.26.0.1": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.6.134": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.131.125": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.93.170": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.96.3": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "belgium.astroapps.io": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "154.16.10.34": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.66.177": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "bulgaria.astroapps.io": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.40.171": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ee.prosetupvideo.shop": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "denmark.astroapps.io": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.speedtest.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "italy.astroapps.io": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "kclx.eu.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "85.206.161.209": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.85.29": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.24.197.20": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.45.141": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "8.6.112.86": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.66.47.74": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.66.44.78": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.26.13.54": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.26.6.171": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "8.6.112.4": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.26.217": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.24.181.93": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "proxy-34l.pages.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.66.45.42": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "188.114.99.0": {
       "status": "down",
       "rtt_ms": null
     },
-    "spacex.com": {
+    "162.159.130.234": {
       "status": "down",
       "rtt_ms": null
     },
-    "118.151.222.66": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "yd.2.hhhhh.eu.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "irfsa.ir": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.26.6.109": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "kozel.cc.cd": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.22.159": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.30.179": {
+    "172.64.154.211": {
       "status": "down",
       "rtt_ms": null
     },
@@ -256,7 +20,15 @@
       "status": "down",
       "rtt_ms": null
     },
-    "104.27.204.44": {
+    "italy.astroapps.io": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.6.134": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "api24-normal-alisg.tiktokv.com": {
       "status": "down",
       "rtt_ms": null
     },
@@ -264,15 +36,27 @@
       "status": "down",
       "rtt_ms": null
     },
-    "104.27.109.16": {
+    "107.189.16.132": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.20.28.233": {
+    "172.64.155.209": {
       "status": "down",
       "rtt_ms": null
     },
-    "8.6.112.0": {
+    "162.159.135.234": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ee.pythonmakemigreat.wiki": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.66.177": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.68.157": {
       "status": "down",
       "rtt_ms": null
     },
@@ -280,39 +64,135 @@
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.78.150": {
+    "104.18.33.45": {
       "status": "down",
       "rtt_ms": null
     },
-    "chatgpt.com": {
+    "108.158.198.2": {
       "status": "down",
       "rtt_ms": null
     },
-    "162.159.228.255": {
+    "denmark.astroapps.io": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.66.47.45": {
+    "cf.cnno.de": {
       "status": "down",
       "rtt_ms": null
     },
-    "edge-relay-c9db.edge-edge-relay-be8e.workers.dev": {
+    "saas.sin.fan": {
       "status": "down",
       "rtt_ms": null
     },
-    "shin-ra.ccwu.cc": {
+    "188.114.98.0": {
       "status": "down",
       "rtt_ms": null
     },
-    "a2c.ir": {
+    "188.114.96.6": {
       "status": "down",
       "rtt_ms": null
     },
-    "tn1r.eu.cc": {
+    "104.16.148.244": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.26.12.31": {
+    "108.159.247.2": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.20.69": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.150.28": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "static.lormit.digital": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.32.47": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "bulgaria.astroapps.io": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.149.244": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ee.prosetupvideo.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.24.197.20": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "still-bar-5702.vpnetwork3567.workers.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.154.113": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "leviko-us6278.shopingggg.ir": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "wryly-messiest.video-streams.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "leviko-us4350.shopingggg.ir": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "belgium.astroapps.io": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "176.122.147.114": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cloudflare.19931110.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "8.6.112.4": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.13.54": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.41.190": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.254.201": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ee-b1.prosetupvideo.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "108.158.198.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.0.89": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.47.74": {
       "status": "down",
       "rtt_ms": null
     }
