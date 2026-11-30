@@ -1,30 +1,30 @@
 {
-  "last_update": "2026-11-29T22:12:39.763812",
-  "total": 40,
+  "last_update": "2026-11-30T03:25:15.185879",
+  "total": 109,
   "up": 0,
-  "down": 40,
+  "down": 109,
   "results": {
-    "162.159.254.201": {
+    "172.67.76.205": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.18.20.69": {
+    "104.20.47.203": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.64.154.113": {
+    "172.67.184.45": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.24.196.20": {
+    "172.67.133.103": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.64.150.28": {
+    "104.17.102.44": {
       "status": "down",
       "rtt_ms": null
     },
-    "8.6.112.4": {
+    "104.18.40.171": {
       "status": "down",
       "rtt_ms": null
     },
@@ -32,87 +32,79 @@
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.148.244": {
+    "172.64.190.222": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.18.21.69": {
+    "172.66.44.200": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.70.206": {
+    "104.18.1.1": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.199.12": {
+    "188.114.97.3": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.75.172": {
+    "172.66.47.202": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.20.0.89": {
+    "104.18.155.229": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.27.97.42": {
+    "104.18.8.246": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.68.157": {
+    "172.64.88.98": {
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.98.0": {
+    "104.21.79.17": {
       "status": "down",
       "rtt_ms": null
     },
-    "belgium.astroapps.io": {
+    "104.21.93.170": {
       "status": "down",
       "rtt_ms": null
     },
-    "italy.astroapps.io": {
+    "188.114.99.8": {
       "status": "down",
       "rtt_ms": null
     },
-    "n50.neproxy.net": {
+    "edg-2oo.pages.dev": {
       "status": "down",
       "rtt_ms": null
     },
-    "cf.cnno.de": {
+    "kclx.eu.org": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.20.5.134": {
+    "188.114.97.6": {
       "status": "down",
       "rtt_ms": null
     },
-    "oral.angelmh.cv": {
+    "162.159.249.92": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.26.13.54": {
+    "172.66.47.45": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.67.80": {
+    "104.18.153.182": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.26.13.31": {
+    "104.26.6.109": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.149.244": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.96.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.66.47.74": {
+    "162.159.160.72": {
       "status": "down",
       "rtt_ms": null
     },
@@ -120,23 +112,107 @@
       "status": "down",
       "rtt_ms": null
     },
-    "104.24.197.20": {
+    "104.26.7.96": {
       "status": "down",
       "rtt_ms": null
     },
-    "108.159.247.3": {
+    "172.67.67.89": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.20.6.134": {
+    "172.67.73.213": {
       "status": "down",
       "rtt_ms": null
     },
-    "8.6.112.86": {
+    "188.114.97.0": {
       "status": "down",
       "rtt_ms": null
     },
-    "bulgaria.astroapps.io": {
+    "104.21.3.133": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.25.5.52": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "77.232.140.7": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "epam.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "fans.liverpool.qzz.io": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "one-for-all.levikogjgfdd.ir": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "tn1r.eu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "8.47.69.6": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.visa.com.sg": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.19.236": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.254.201": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.160.130": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.160.192": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.27.204.44": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.13.31": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "8.6.112.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.14.123": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "48.102.214.173": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.5.134": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.32.166": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.85.29": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "mybb.com": {
       "status": "down",
       "rtt_ms": null
     },
@@ -144,23 +220,223 @@
       "status": "down",
       "rtt_ms": null
     },
+    "172.66.44.124": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.74.177": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "92.53.190.167": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.96.6": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "vless4.gem-audio2.us.ci": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.74.214": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.209.13": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.96.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.253.26.143": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.27.109.16": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.6.171": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.80.1": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.68.157": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.163.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.6.134": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.207.25": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.188.75": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.14.111": {
+      "status": "down",
+      "rtt_ms": null
+    },
     "denmark.astroapps.io": {
       "status": "down",
       "rtt_ms": null
     },
-    "static.craveo.buzz": {
+    "172.66.47.18": {
       "status": "down",
       "rtt_ms": null
     },
-    "static.lormit.digital": {
+    "104.18.0.1": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.26.12.31": {
+    "172.67.75.194": {
       "status": "down",
       "rtt_ms": null
     },
-    "leviko-us4350.shopingggg.ir": {
+    "cloudflare.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.47.56": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.140.95": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.26.94": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.24.225.89": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.30.179": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.65.56": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.69.152": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.128.201": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.75.172": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "23.227.38.74": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.13.140": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "8.6.112.86": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.96.94": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "panel-silence.snqko10.workers.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.4.157": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.161.104": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cfnode-11ivy8.pages.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.45.42": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.20.69": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "belgium.astroapps.io": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "floral-grass-aa1e.dianawpewpek1.workers.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.79.160": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "151.242.43.44": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.131.125": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.96.9": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.70.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "50.7.196.235": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.47.178": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.130.187": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.96.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "k9-85j.pages.dev": {
       "status": "down",
       "rtt_ms": null
     }
