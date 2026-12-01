@@ -1,10 +1,122 @@
 {
-  "last_update": "2026-12-01T04:38:48.061827",
-  "total": 63,
-  "up": 0,
-  "down": 63,
+  "last_update": "2026-12-01T23:07:29.255560",
+  "total": 33,
+  "up": 28,
+  "down": 5,
   "results": {
+    "188.114.98.0": {
+      "status": "up",
+      "rtt_ms": 6.01
+    },
+    "201.58.190.223": {
+      "status": "up",
+      "rtt_ms": 158.0
+    },
+    "177.202.68.217": {
+      "status": "up",
+      "rtt_ms": 158.0
+    },
+    "201.58.178.197": {
+      "status": "up",
+      "rtt_ms": 162.0
+    },
+    "5.1.40.51": {
+      "status": "up",
+      "rtt_ms": 161.0
+    },
+    "201.58.178.207": {
+      "status": "up",
+      "rtt_ms": 163.0
+    },
+    "208.69.78.217": {
+      "status": "up",
+      "rtt_ms": 166.0
+    },
+    "177.3.213.177": {
+      "status": "up",
+      "rtt_ms": 165.0
+    },
+    "168.113.187.116": {
+      "status": "up",
+      "rtt_ms": 179.0
+    },
+    "168.113.141.142": {
+      "status": "up",
+      "rtt_ms": 186.0
+    },
     "91.211.27.231": {
+      "status": "up",
+      "rtt_ms": 187.0
+    },
+    "185.39.205.182": {
+      "status": "up",
+      "rtt_ms": 185.0
+    },
+    "168.113.143.31": {
+      "status": "up",
+      "rtt_ms": 199.0
+    },
+    "lesson14.schoolpizorbz.xyz": {
+      "status": "up",
+      "rtt_ms": 158.0
+    },
+    "lesson3.schoolpizorbz.xyz": {
+      "status": "up",
+      "rtt_ms": 158.0
+    },
+    "demsnp.welnax.ir": {
+      "status": "up",
+      "rtt_ms": 6.12
+    },
+    "demsn.welnax.ir": {
+      "status": "up",
+      "rtt_ms": 161.0
+    },
+    "188.114.97.6": {
+      "status": "up",
+      "rtt_ms": 7.22
+    },
+    "104.20.0.89": {
+      "status": "up",
+      "rtt_ms": 6.38
+    },
+    "denmark.astroapps.io": {
+      "status": "up",
+      "rtt_ms": 5.83
+    },
+    "153.76.190.31": {
+      "status": "up",
+      "rtt_ms": 144.0
+    },
+    "201.58.180.66": {
+      "status": "up",
+      "rtt_ms": 158.0
+    },
+    "2.59.183.167": {
+      "status": "up",
+      "rtt_ms": 140.0
+    },
+    "177.202.76.30": {
+      "status": "up",
+      "rtt_ms": 158.0
+    },
+    "152.53.182.222": {
+      "status": "up",
+      "rtt_ms": 185.0
+    },
+    "168.113.142.223": {
+      "status": "up",
+      "rtt_ms": 186.0
+    },
+    "201.58.178.236": {
+      "status": "up",
+      "rtt_ms": 158.0
+    },
+    "pl-b1.golangwikito.cfd": {
+      "status": "up",
+      "rtt_ms": 158.0
+    },
+    "195.123.213.28": {
       "status": "down",
       "rtt_ms": null
     },
@@ -12,239 +124,7 @@
       "status": "down",
       "rtt_ms": null
     },
-    "82.118.16.187": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "201.58.190.223": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "37.235.152.71": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "31.76.39.214": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "128.254.186.113": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ee.prosetupvideo.shop": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "pl-b1.golangwikito.cfd": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "82.118.19.153": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "62.210.24.143": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "193.202.113.122": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "23.166.88.229": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ee1-g4i.wcloud.su": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "gems.shhgang.top": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "node.codyplus.app": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "data3.inboxlv.app": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "italy.astroapps.io": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "lesson15.schoolpizorbz.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "lesson3.schoolpizorbz.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "201.58.178.236": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "191.217.215.228": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "167.17.64.42": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "data6.inboxlv.app": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.145.56.191": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "217.60.57.76": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "201.58.178.197": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "31.59.179.77": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "46.29.255.123": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "82.118.22.161": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "159.194.197.39": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "1c.hlclub.tech": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "89.124.95.171": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "196.240.125.254": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "191.44.118.152": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "belgium.astroapps.io": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "77.90.161.15": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ee.pythonmakemigreat.wiki": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "195.123.213.28": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "144.31.174.2": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "50.7.221.229": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "152.53.182.222": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "167.17.64.176": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "216.106.187.170": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "31.56.18.99": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "168.113.142.223": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.88.176.223": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "88.216.130.144": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "46.28.71.247": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "31.58.191.93": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "141.193.213.21": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.0.89": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "138.199.55.246": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ev.zoom.us": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "201.58.178.207": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "data2.inboxlv.app": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "de01.node.qixi.best": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "lesson14.schoolpizorbz.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "46.28.67.55": {
       "status": "down",
       "rtt_ms": null
     },
@@ -252,7 +132,7 @@
       "status": "down",
       "rtt_ms": null
     },
-    "186.190.215.12": {
+    "217.60.57.76": {
       "status": "down",
       "rtt_ms": null
     }
