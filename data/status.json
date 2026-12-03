@@ -1,42 +1,46 @@
 {
-  "last_update": "2026-12-02T18:10:26.363881",
-  "total": 42,
-  "up": 0,
-  "down": 42,
+  "last_update": "2026-12-03T19:28:25.410636",
+  "total": 23,
+  "up": 18,
+  "down": 5,
   "results": {
-    "167.17.64.42": {
-      "status": "down",
-      "rtt_ms": null
+    "104.19.45.16": {
+      "status": "up",
+      "rtt_ms": 2.1
     },
     "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
+      "status": "up",
+      "rtt_ms": 1.94
     },
-    "62.93.166.155": {
-      "status": "down",
-      "rtt_ms": null
+    "188.114.97.6": {
+      "status": "up",
+      "rtt_ms": 2.03
     },
-    "201.58.178.197": {
-      "status": "down",
-      "rtt_ms": null
+    "104.20.0.89": {
+      "status": "up",
+      "rtt_ms": 1.71
     },
-    "62.93.166.168": {
-      "status": "down",
-      "rtt_ms": null
+    "179.255.176.26": {
+      "status": "up",
+      "rtt_ms": 79.7
     },
-    "23.166.88.229": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "201.58.190.223": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "201.58.178.236": {
-      "status": "down",
-      "rtt_ms": null
+    "172.99.189.133": {
+      "status": "up",
+      "rtt_ms": 79.8
     },
     "152.53.182.222": {
+      "status": "up",
+      "rtt_ms": 91.8
+    },
+    "177.3.213.177": {
+      "status": "up",
+      "rtt_ms": 95.2
+    },
+    "92.242.165.141": {
+      "status": "up",
+      "rtt_ms": 101.0
+    },
+    "23.166.88.229": {
       "status": "down",
       "rtt_ms": null
     },
@@ -44,131 +48,51 @@
       "status": "down",
       "rtt_ms": null
     },
-    "48.102.174.147": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.0.89": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "177.202.76.30": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "italy.astroapps.io": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "belgium.astroapps.io": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "pl-b1.golangwikito.cfd": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "leviko-pl4280.shopingggg.ir": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "lesson7.schoolpizorbz.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "lesson15.schoolpizorbz.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "demsnp.welnax.ir": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "201.58.180.66": {
-      "status": "down",
-      "rtt_ms": null
+    "138.199.55.246": {
+      "status": "up",
+      "rtt_ms": 110.0
     },
     "186.190.215.47": {
       "status": "down",
       "rtt_ms": null
     },
-    "196.240.125.226": {
-      "status": "down",
-      "rtt_ms": null
+    "45.88.176.232": {
+      "status": "up",
+      "rtt_ms": 121.0
     },
-    "178.254.168.90": {
-      "status": "down",
-      "rtt_ms": null
+    "168.113.143.31": {
+      "status": "up",
+      "rtt_ms": 119.0
     },
-    "177.3.213.177": {
-      "status": "down",
-      "rtt_ms": null
+    "91.211.27.231": {
+      "status": "up",
+      "rtt_ms": 136.0
+    },
+    "demsn.welnax.ir": {
+      "status": "up",
+      "rtt_ms": 91.2
+    },
+    "leviko-pl4280.shopingggg.ir": {
+      "status": "up",
+      "rtt_ms": 148.0
+    },
+    "demsnp.welnax.ir": {
+      "status": "up",
+      "rtt_ms": 2.06
+    },
+    "62.93.166.168": {
+      "status": "up",
+      "rtt_ms": 99.0
     },
     "208.69.78.217": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "138.124.86.230": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "138.199.55.246": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "201.58.178.207": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "render.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "195.123.213.28": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "186.190.215.12": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "lesson4.schoolpizorbz.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "191.217.215.228": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "panel.hoseinaz.ir": {
-      "status": "down",
-      "rtt_ms": null
+      "status": "up",
+      "rtt_ms": 105.0
     },
     "217.60.57.76": {
       "status": "down",
       "rtt_ms": null
     },
-    "179.255.176.26": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "lesson2.schoolpizorbz.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "lesson14.schoolpizorbz.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "lesson3.schoolpizorbz.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "177.202.68.217": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "168.113.143.31": {
+    "82.118.16.187": {
       "status": "down",
       "rtt_ms": null
     }
