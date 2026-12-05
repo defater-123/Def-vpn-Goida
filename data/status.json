@@ -1,14 +1,14 @@
 {
-  "last_update": "2026-12-04T18:38:18.294840",
-  "total": 24,
+  "last_update": "2026-12-05T01:20:33.061404",
+  "total": 26,
   "up": 0,
-  "down": 24,
+  "down": 26,
   "results": {
-    "23.166.88.229": {
+    "172.99.189.133": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.207.3": {
+    "144.31.179.230": {
       "status": "down",
       "rtt_ms": null
     },
@@ -16,15 +16,7 @@
       "status": "down",
       "rtt_ms": null
     },
-    "168.113.141.142": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "85.208.69.43": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "62.93.166.168": {
+    "152.53.182.222": {
       "status": "down",
       "rtt_ms": null
     },
@@ -32,23 +24,11 @@
       "status": "down",
       "rtt_ms": null
     },
-    "62.93.166.155": {
+    "172.67.207.3": {
       "status": "down",
       "rtt_ms": null
     },
-    "176.57.218.230": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "144.31.174.14": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.0.89": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.98.0": {
+    "186.190.215.12": {
       "status": "down",
       "rtt_ms": null
     },
@@ -56,7 +36,35 @@
       "status": "down",
       "rtt_ms": null
     },
-    "8.6.112.0": {
+    "45.59.125.74": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "62.93.166.168": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "186.190.215.47": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "k7m2.mediastok.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "23.166.88.229": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "85.208.69.43": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.145.56.45": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.0.89": {
       "status": "down",
       "rtt_ms": null
     },
@@ -68,14 +76,6 @@
       "status": "down",
       "rtt_ms": null
     },
-    "167.17.64.42": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "138.199.55.246": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "demsnp.welnax.ir": {
       "status": "down",
       "rtt_ms": null
@@ -84,19 +84,27 @@
       "status": "down",
       "rtt_ms": null
     },
-    "186.190.215.47": {
+    "168.113.141.142": {
       "status": "down",
       "rtt_ms": null
     },
-    "152.53.182.222": {
+    "ru.cutemedia.lol": {
       "status": "down",
       "rtt_ms": null
     },
-    "153.76.190.31": {
+    "138.199.55.246": {
       "status": "down",
       "rtt_ms": null
     },
-    "186.190.215.12": {
+    "168.113.143.31": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "62.93.166.155": {
       "status": "down",
       "rtt_ms": null
     }
