@@ -1,10 +1,50 @@
 {
-  "last_update": "2026-12-05T01:20:33.061404",
-  "total": 26,
+  "last_update": "2026-12-05T09:18:31.892617",
+  "total": 39,
   "up": 0,
-  "down": 26,
+  "down": 39,
   "results": {
-    "172.99.189.133": {
+    "152.53.182.222": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "168.113.140.125": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "138.199.55.246": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.145.56.134": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.92.161.166": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "83.171.241.173": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "186.190.215.12": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "87.239.135.46": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "167.17.64.42": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "48.102.216.95": {
       "status": "down",
       "rtt_ms": null
     },
@@ -16,7 +56,7 @@
       "status": "down",
       "rtt_ms": null
     },
-    "152.53.182.222": {
+    "213.139.208.247": {
       "status": "down",
       "rtt_ms": null
     },
@@ -24,55 +64,11 @@
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.207.3": {
+    "game.lockaway.top": {
       "status": "down",
       "rtt_ms": null
     },
-    "186.190.215.12": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "177.3.213.177": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.59.125.74": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "62.93.166.168": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "186.190.215.47": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "k7m2.mediastok.shop": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "23.166.88.229": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "85.208.69.43": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.145.56.45": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.0.89": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "208.69.78.217": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "217.60.57.76": {
+    "demsn.welnax.ir": {
       "status": "down",
       "rtt_ms": null
     },
@@ -80,7 +76,15 @@
       "status": "down",
       "rtt_ms": null
     },
-    "cloud-de04.dynv6.net": {
+    "mcsp.67resserv67.info": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "pl-b1.golangwikito.cfd": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.0.89": {
       "status": "down",
       "rtt_ms": null
     },
@@ -88,11 +92,55 @@
       "status": "down",
       "rtt_ms": null
     },
-    "ru.cutemedia.lol": {
+    "62.93.166.168": {
       "status": "down",
       "rtt_ms": null
     },
-    "138.199.55.246": {
+    "23.166.88.229": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.6": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "62.93.166.155": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "208.69.78.217": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "153.76.190.31": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "31.57.211.76": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "nl.alpheratzz.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "31.77.138.33": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "145.249.109.248": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "177.3.213.177": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "167.17.64.176": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "186.190.215.47": {
       "status": "down",
       "rtt_ms": null
     },
@@ -100,11 +148,15 @@
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.98.0": {
+    "217.60.57.76": {
       "status": "down",
       "rtt_ms": null
     },
-    "62.93.166.155": {
+    "172.67.207.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cloud-de04.dynv6.net": {
       "status": "down",
       "rtt_ms": null
     }
