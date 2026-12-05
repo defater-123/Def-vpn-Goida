@@ -1,142 +1,10 @@
 {
-  "last_update": "2026-12-05T09:18:31.892617",
-  "total": 39,
+  "last_update": "2026-12-05T18:14:39.472490",
+  "total": 24,
   "up": 0,
-  "down": 39,
+  "down": 24,
   "results": {
-    "152.53.182.222": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "168.113.140.125": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "138.199.55.246": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.145.56.134": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.92.161.166": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "83.171.241.173": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "186.190.215.12": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "87.239.135.46": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "167.17.64.42": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "48.102.216.95": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "144.31.179.230": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "134.195.199.16": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "213.139.208.247": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.50.146": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "game.lockaway.top": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "demsn.welnax.ir": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "demsnp.welnax.ir": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "mcsp.67resserv67.info": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "pl-b1.golangwikito.cfd": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.0.89": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "168.113.141.142": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "62.93.166.168": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "23.166.88.229": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "62.93.166.155": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "208.69.78.217": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "153.76.190.31": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "31.57.211.76": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "nl.alpheratzz.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "31.77.138.33": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "145.249.109.248": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "177.3.213.177": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "167.17.64.176": {
       "status": "down",
       "rtt_ms": null
     },
@@ -144,11 +12,39 @@
       "status": "down",
       "rtt_ms": null
     },
-    "168.113.143.31": {
+    "134.195.199.16": {
       "status": "down",
       "rtt_ms": null
     },
-    "217.60.57.76": {
+    "45.145.56.87": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "194.58.60.215": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.0.89": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "sopor-gpbs.amirkhanir20.workers.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "152.53.182.222": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "136.234.36.211": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "138.199.55.246": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "82.148.240.113": {
       "status": "down",
       "rtt_ms": null
     },
@@ -156,7 +52,51 @@
       "status": "down",
       "rtt_ms": null
     },
-    "cloud-de04.dynv6.net": {
+    "186.190.215.12": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "153.76.190.31": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "62.93.166.155": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.128.240": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "167.17.64.42": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "game.lockaway.top": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "vasya.lockaway.top": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.speedtest.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "23.166.88.229": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "62.93.166.168": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "144.31.179.230": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "208.69.78.217": {
       "status": "down",
       "rtt_ms": null
     }
