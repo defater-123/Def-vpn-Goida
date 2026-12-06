@@ -1,42 +1,34 @@
 {
-  "last_update": "2026-12-05T18:14:39.472490",
-  "total": 24,
+  "last_update": "2026-12-06T00:03:37.581285",
+  "total": 26,
   "up": 0,
-  "down": 24,
+  "down": 26,
   "results": {
-    "188.114.98.0": {
+    "23.166.88.229": {
       "status": "down",
       "rtt_ms": null
     },
-    "186.190.215.47": {
+    "159.246.55.98": {
       "status": "down",
       "rtt_ms": null
     },
-    "134.195.199.16": {
+    "45.88.176.232": {
       "status": "down",
       "rtt_ms": null
     },
-    "45.145.56.87": {
+    "104.17.145.145": {
       "status": "down",
       "rtt_ms": null
     },
-    "194.58.60.215": {
+    "nl-ams-ovh-03.kolhoz.fuck-rkn.xyz": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.20.0.89": {
+    "172.64.150.13": {
       "status": "down",
       "rtt_ms": null
     },
-    "sopor-gpbs.amirkhanir20.workers.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "152.53.182.222": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "136.234.36.211": {
+    "82.118.22.161": {
       "status": "down",
       "rtt_ms": null
     },
@@ -44,19 +36,15 @@
       "status": "down",
       "rtt_ms": null
     },
-    "82.148.240.113": {
+    "136.234.36.211": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.207.3": {
+    "186.190.215.47": {
       "status": "down",
       "rtt_ms": null
     },
-    "186.190.215.12": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "153.76.190.31": {
+    "159.89.87.21": {
       "status": "down",
       "rtt_ms": null
     },
@@ -64,27 +52,35 @@
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.128.240": {
+    "104.26.14.111": {
       "status": "down",
       "rtt_ms": null
     },
-    "167.17.64.42": {
+    "134.195.199.16": {
       "status": "down",
       "rtt_ms": null
     },
-    "game.lockaway.top": {
+    "152.53.182.222": {
       "status": "down",
       "rtt_ms": null
     },
-    "vasya.lockaway.top": {
+    "186.190.215.12": {
       "status": "down",
       "rtt_ms": null
     },
-    "www.speedtest.net": {
+    "188.114.98.0": {
       "status": "down",
       "rtt_ms": null
     },
-    "23.166.88.229": {
+    "212.16.92.154": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "pub.plumstatic.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cloud-de04.dynv6.net": {
       "status": "down",
       "rtt_ms": null
     },
@@ -92,11 +88,23 @@
       "status": "down",
       "rtt_ms": null
     },
-    "144.31.179.230": {
+    "172.64.150.205": {
       "status": "down",
       "rtt_ms": null
     },
-    "208.69.78.217": {
+    "162.159.152.118": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.145.56.45": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.0.89": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "xinnusvpn.duckdns.org": {
       "status": "down",
       "rtt_ms": null
     }
