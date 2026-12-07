@@ -1,46 +1,18 @@
 {
-  "last_update": "2026-12-06T22:51:18.103431",
-  "total": 21,
+  "last_update": "2026-12-07T03:51:33.073916",
+  "total": 30,
   "up": 0,
-  "down": 21,
+  "down": 30,
   "results": {
-    "191.217.215.228": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "85.198.86.112": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "132.243.167.204": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "217.60.25.67": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.0.89": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.150.13": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "186.190.215.12": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "82.118.16.189": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.150.205": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "134.195.199.16": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "85.209.129.88": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "62.93.166.155": {
       "status": "down",
       "rtt_ms": null
     },
@@ -48,19 +20,7 @@
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.64.155": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "179.255.176.26": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "177.3.213.177": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "23.166.88.229": {
+    "172.64.150.13": {
       "status": "down",
       "rtt_ms": null
     },
@@ -68,23 +28,99 @@
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.98.0": {
+    "172.64.150.205": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.26.3.242": {
+    "167.17.64.176": {
       "status": "down",
       "rtt_ms": null
     },
-    "186.190.215.47": {
+    "196.198.111.229": {
       "status": "down",
       "rtt_ms": null
     },
-    "data.plumstatic.com": {
+    "23.166.88.229": {
       "status": "down",
       "rtt_ms": null
     },
-    "62.93.166.155": {
+    "162.159.152.118": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.145.145": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "177.3.213.177": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "186.190.215.12": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.207.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "91.211.27.231": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.0.89": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "152.53.182.222": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "pics.plumstatic.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "demsnp.welnax.ir": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.145.43": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "196.198.111.198": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "167.17.64.42": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.95.232.233": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "196.198.111.212": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13.143.137.15": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "94.183.152.84": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.50.146": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "dl.plumstatic.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "pl-b1.golangwikito.cfd": {
       "status": "down",
       "rtt_ms": null
     }
