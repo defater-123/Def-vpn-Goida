@@ -1,266 +1,190 @@
 {
-  "last_update": "2026-12-08T03:40:07.839062",
-  "total": 65,
-  "up": 58,
-  "down": 7,
+  "last_update": "2026-12-08T14:53:05.419096",
+  "total": 46,
+  "up": 0,
+  "down": 46,
   "results": {
-    "blob.plumstatic.com": {
-      "status": "up",
-      "rtt_ms": 1.93
+    "hub.0000000000000.space": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "dl.plumstatic.com": {
-      "status": "up",
-      "rtt_ms": 1.88
+    "46.33.9.244": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "www.zoom.us": {
-      "status": "up",
-      "rtt_ms": 1.74
-    },
-    "audio.plumstatic.com": {
-      "status": "up",
-      "rtt_ms": 2.26
-    },
-    "assets2.plumstatic.com": {
-      "status": "up",
-      "rtt_ms": 2.55
-    },
-    "files.plumstatic.com": {
-      "status": "up",
-      "rtt_ms": 2.41
-    },
-    "content.plumstatic.com": {
-      "status": "up",
-      "rtt_ms": 2.0
-    },
-    "s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "up",
-      "rtt_ms": 2.31
-    },
-    "sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "up",
-      "rtt_ms": 2.17
-    },
-    "a67a39g.us12.safetunn.shop": {
-      "status": "up",
-      "rtt_ms": 116.0
-    },
-    "r7.pythonmakemigreat.wiki": {
-      "status": "up",
-      "rtt_ms": 125.0
-    },
-    "cloudzy.tvbs747.eu.cc": {
-      "status": "up",
-      "rtt_ms": 2.13
-    },
-    "95e489t.pl17.hopnode.icu": {
-      "status": "up",
-      "rtt_ms": 121.0
-    },
-    "bdc5a0t.lt1.h1clayd.click": {
-      "status": "up",
-      "rtt_ms": 130.0
-    },
-    "85d9e9g.pl17.hopnode.icu": {
-      "status": "up",
-      "rtt_ms": 120.0
-    },
-    "878a3bx.pl17.hopnode.icu": {
-      "status": "up",
-      "rtt_ms": 118.0
-    },
-    "76574ct.nl8.h1clayd.click": {
-      "status": "up",
-      "rtt_ms": 97.6
-    },
-    "ru-nltw1.wemakecode.ru": {
-      "status": "up",
-      "rtt_ms": 126.0
-    },
-    "162.159.152.118": {
-      "status": "up",
-      "rtt_ms": 2.54
-    },
-    "104.21.50.146": {
-      "status": "up",
-      "rtt_ms": 2.82
-    },
-    "172.67.74.177": {
-      "status": "up",
-      "rtt_ms": 2.47
-    },
-    "ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "up",
-      "rtt_ms": 2.85
-    },
-    "45.88.183.55": {
-      "status": "up",
-      "rtt_ms": 97.2
-    },
-    "8cc3e3t.us12.safetunn.shop": {
-      "status": "up",
-      "rtt_ms": 116.0
-    },
-    "files2.plumstatic.com": {
-      "status": "up",
-      "rtt_ms": 1.86
-    },
-    "ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "up",
-      "rtt_ms": 2.2
-    },
-    "img2.plumstatic.com": {
-      "status": "up",
-      "rtt_ms": 2.45
-    },
-    "172.64.150.205": {
-      "status": "up",
-      "rtt_ms": 2.6
-    },
-    "104.24.9.103": {
-      "status": "up",
-      "rtt_ms": 2.59
-    },
-    "mirror.plumstatic.com": {
-      "status": "up",
-      "rtt_ms": 2.52
-    },
-    "c2a3fcg.de27.hopnode.icu": {
-      "status": "up",
-      "rtt_ms": 115.0
-    },
-    "83.171.241.206": {
-      "status": "up",
-      "rtt_ms": 132.0
-    },
-    "bdc5a0t.lt4.h1clayd.click": {
-      "status": "up",
-      "rtt_ms": 122.0
+    "83.171.241.236": {
+      "status": "down",
+      "rtt_ms": null
     },
     "172.64.150.13": {
-      "status": "up",
-      "rtt_ms": 2.37
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.150.205": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "5.181.20.187": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "177.3.209.210": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.146.30": {
+      "status": "down",
+      "rtt_ms": null
     },
     "res.plumstatic.com": {
-      "status": "up",
-      "rtt_ms": 1.75
+      "status": "down",
+      "rtt_ms": null
     },
-    "104.26.14.111": {
-      "status": "up",
-      "rtt_ms": 2.23
+    "8bdc5dx.nl16.safetunn.shop": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "8.6.112.0": {
-      "status": "up",
-      "rtt_ms": 2.7
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "s3.plumstatic.com": {
-      "status": "up",
-      "rtt_ms": 2.5
+    "31.77.131.6": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "static.plumstatic.com": {
-      "status": "up",
-      "rtt_ms": 1.81
+    "104.17.145.145": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "up",
-      "rtt_ms": 2.15
+    "kr.kefenhuimin.com": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "104.21.74.169": {
-      "status": "up",
-      "rtt_ms": 2.65
+    "40.80.94.58": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "82.148.230.250": {
-      "status": "up",
-      "rtt_ms": 16.3
+    "proxy999.alwaysdata.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "6d0d3ct.se5.h1clayd.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "e3b2d8x.ch1.h1clayd.click": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "bdc5a0t.lt4.h1clayd.click": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "4935e4t.de25.h1clayd.click": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "185.223.57.113": {
+      "status": "down",
+      "rtt_ms": null
     },
     "104.20.0.89": {
-      "status": "up",
-      "rtt_ms": 2.26
+      "status": "down",
+      "rtt_ms": null
     },
-    "5.175.236.195": {
-      "status": "up",
-      "rtt_ms": 112.0
+    "135.126.45.31": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "qqqqqqq.33-02.kdns.fr": {
-      "status": "up",
-      "rtt_ms": 2.72
+    "104.24.9.103": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "storage-finland.peregrine-sub.net": {
-      "status": "up",
-      "rtt_ms": 102.0
+    "135.126.45.29": {
+      "status": "down",
+      "rtt_ms": null
     },
     "150.40.126.40": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.145.43": {
-      "status": "up",
-      "rtt_ms": 2.08
-    },
-    "storage.plumstatic.com": {
-      "status": "up",
-      "rtt_ms": 1.94
-    },
-    "store-s73x.sagereef.org": {
+    "185.31.40.28": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.145.145": {
-      "status": "up",
-      "rtt_ms": 1.98
+    "104.18.79.242": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "up",
-      "rtt_ms": 2.23
+    "93.189.228.21": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "185.249.154.70": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.152.118": {
+      "status": "down",
+      "rtt_ms": null
     },
     "kfz.enzonic.dev": {
-      "status": "up",
-      "rtt_ms": 2.23
-    },
-    "46.33.9.244": {
-      "status": "up",
-      "rtt_ms": 77.6
-    },
-    "172.67.207.3": {
-      "status": "up",
-      "rtt_ms": 1.8
-    },
-    "131.123.42.245": {
-      "status": "up",
-      "rtt_ms": 112.0
-    },
-    "demsnp.welnax.ir": {
-      "status": "up",
-      "rtt_ms": 2.42
-    },
-    "by1.nfnpx.online": {
-      "status": "up",
-      "rtt_ms": 98.3
-    },
-    "71b840t.de7.h1clayd.click": {
-      "status": "up",
-      "rtt_ms": 107.0
-    },
-    "e3b2d8x.ch1.h1clayd.click": {
-      "status": "up",
-      "rtt_ms": 109.0
-    },
-    "wallweb-f078.shipzo.tech": {
       "status": "down",
       "rtt_ms": null
     },
-    "45.95.169.35": {
+    "104.21.26.207": {
       "status": "down",
       "rtt_ms": null
     },
-    "89.35.14.41": {
+    "201.58.184.209": {
       "status": "down",
       "rtt_ms": null
     },
-    "wallweb-fae2.shipzo.tech": {
+    "qqqqqqq.33-02.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "shop-2pbd.sagereef.org": {
+    "saas.sin.fan": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.74.177": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.14.111": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "db66aft.ch1.h1clayd.click": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "194.58.42.76": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.130.231.58": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.145.43": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.95.96.212": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.speedtest.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cloudzy.tvbs747.eu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "bdc5a0t.lt3.h1clayd.click": {
       "status": "down",
       "rtt_ms": null
     }
