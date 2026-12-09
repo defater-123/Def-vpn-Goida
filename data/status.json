@@ -1,98 +1,10 @@
 {
-  "last_update": "2026-12-08T14:53:05.419096",
-  "total": 46,
+  "last_update": "2026-12-09T01:01:58.279043",
+  "total": 47,
   "up": 0,
-  "down": 46,
+  "down": 47,
   "results": {
-    "hub.0000000000000.space": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "46.33.9.244": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "83.171.241.236": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.150.13": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.150.205": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "5.181.20.187": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "177.3.209.210": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.146.30": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "res.plumstatic.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "8bdc5dx.nl16.safetunn.shop": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "31.77.131.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.145.145": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "kr.kefenhuimin.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "40.80.94.58": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "proxy999.alwaysdata.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "6d0d3ct.se5.h1clayd.shop": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "e3b2d8x.ch1.h1clayd.click": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "bdc5a0t.lt4.h1clayd.click": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "4935e4t.de25.h1clayd.click": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "185.223.57.113": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.0.89": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "135.126.45.31": {
+    "172.67.74.177": {
       "status": "down",
       "rtt_ms": null
     },
@@ -100,71 +12,7 @@
       "status": "down",
       "rtt_ms": null
     },
-    "135.126.45.29": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "150.40.126.40": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "185.31.40.28": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.79.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "93.189.228.21": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "185.249.154.70": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.152.118": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "kfz.enzonic.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.26.207": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "201.58.184.209": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "qqqqqqq.33-02.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "saas.sin.fan": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.74.177": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.26.14.111": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "db66aft.ch1.h1clayd.click": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "194.58.42.76": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.130.231.58": {
+    "172.64.150.205": {
       "status": "down",
       "rtt_ms": null
     },
@@ -172,11 +20,51 @@
       "status": "down",
       "rtt_ms": null
     },
-    "45.95.96.212": {
+    "104.17.145.145": {
       "status": "down",
       "rtt_ms": null
     },
-    "www.speedtest.net": {
+    "172.64.150.13": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.155.153": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "qvk5au-nl.happy-cozy.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.14.111": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.50.146": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "77.83.198.35": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "bdc5a0t.lt1.h1clayd.click": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "news.cityguide.site": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "qqqqqqq.33-02.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
@@ -184,7 +72,123 @@
       "status": "down",
       "rtt_ms": null
     },
+    "717252g.nl8.h1clayd.click": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "db66aft.ch1.h1clayd.click": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "rr.r0-4.cc.cd": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.146.30": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.152.118": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "a67a39g.us12.safetunn.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "3.169.84.61": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.80.241": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ws.liuzedong.ltd": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.207.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "sssss.444411111.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "q.99944444.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "8cc3e3t.us12.safetunn.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "6eceedt.tr2.safetunn.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "demsnp.welnax.ir": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "storage-finland.peregrine-sub.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "3.66-02.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "res.plumstatic.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
     "bdc5a0t.lt3.h1clayd.click": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "fcbda2g.ch1.h1clayd.click": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "trtn.fusetea.ir": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.20.0.89": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "e3b2d8x.ch1.h1clayd.click": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "8.6.112.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.28.121": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "kfz.enzonic.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "144.31.131.15": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "8d3887t.nl25.h1clayd.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "bbb.1111-08.ccwu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "bdc5a0t.lt4.h1clayd.click": {
       "status": "down",
       "rtt_ms": null
     }
