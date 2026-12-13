@@ -1,94 +1,26 @@
 {
-  "last_update": "2026-12-12T17:20:10.175516",
-  "total": 48,
+  "last_update": "2026-12-13T06:57:13.584452",
+  "total": 91,
   "up": 0,
-  "down": 48,
+  "down": 91,
   "results": {
-    "104.17.145.145": {
+    "cfnode-11ivy8.pages.dev": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.24.9.103": {
+    "104.25.0.1": {
       "status": "down",
       "rtt_ms": null
     },
-    "5.255.121.5": {
+    "104.20.62.55": {
       "status": "down",
       "rtt_ms": null
     },
-    "170.114.52.2": {
+    "104.21.108.4": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.64.150.205": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.7.70": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.146.30": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "r2.w-9.de5.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "qqg.bsbb.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "assets.lvregina.top": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "8d3887t.nl25.h1clayd.shop": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "6eceedt.tr2.safetunn.shop": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "qqqqqqq.33-02.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "15b171g.nl7.h1clayd.click": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "76574ct.nl8.h1clayd.click": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "fc82dfx.nl8.h1clayd.click": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "e60833x.nl7.h1clayd.click": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.26.14.111": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "kx7.pythonmakemigreat.wiki": {
+    "104.18.8.246": {
       "status": "down",
       "rtt_ms": null
     },
@@ -96,39 +28,83 @@
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.3.81": {
+    "104.26.12.31": {
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.99.137": {
+    "104.18.13.229": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.145.43": {
+    "172.67.160.192": {
       "status": "down",
       "rtt_ms": null
     },
-    "45.131.4.255": {
+    "k9-85j.pages.dev": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.64.150.13": {
+    "104.20.22.159": {
       "status": "down",
       "rtt_ms": null
     },
-    "f9.w-2.de5.net": {
+    "104.18.26.217": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.117.43": {
+    "floral-grass-aa1e.dianawpewpek1.workers.dev": {
       "status": "down",
       "rtt_ms": null
     },
-    "sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+    "104.27.204.44": {
       "status": "down",
       "rtt_ms": null
     },
-    "f6.w-2.de5.net": {
+    "shuviu.de": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.visa.com.sg": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "fans.liverpool.qzz.io": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "vless4.gem-audio2.us.ci": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "nuclear.us.kg": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cf.090227.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.24.255.191": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.76.230": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.44.78": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "6izx53eiuuzs.sandy-canyon-9143.workers.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.19.124": {
       "status": "down",
       "rtt_ms": null
     },
@@ -136,63 +112,259 @@
       "status": "down",
       "rtt_ms": null
     },
-    "r1.w-9.de5.net": {
+    "104.21.74.214": {
       "status": "down",
       "rtt_ms": null
     },
-    "bdc5a0t.lt4.h1clayd.click": {
+    "104.21.231.123": {
       "status": "down",
       "rtt_ms": null
     },
-    "3.169.84.61": {
+    "14f7f5f0.mrbl69black.pages.dev": {
       "status": "down",
       "rtt_ms": null
     },
-    "t9.w-9.de5.net": {
+    "64.6.65.6": {
       "status": "down",
       "rtt_ms": null
     },
-    "f5.w-2.de5.net": {
+    "172.67.167.179": {
       "status": "down",
       "rtt_ms": null
     },
-    "f3.w-2.de5.net": {
+    "www.visa.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "www.zoom.us": {
+    "172.67.141.182": {
       "status": "down",
       "rtt_ms": null
     },
-    "162.159.152.118": {
+    "kclx.eu.org": {
       "status": "down",
       "rtt_ms": null
     },
-    "01zhuweyungs.foxvpn551144.workers.dev": {
+    "104.21.77.142": {
       "status": "down",
       "rtt_ms": null
     },
-    "f7.w-2.de5.net": {
+    "104.21.32.240": {
       "status": "down",
       "rtt_ms": null
     },
-    "sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+    "super-union-c1de.tyjdt4yy.workers.dev": {
       "status": "down",
       "rtt_ms": null
     },
-    "bd09cbr.nl10.hopnode.icu": {
+    "104.20.30.179": {
       "status": "down",
       "rtt_ms": null
     },
-    "6d0d3ct.se5.h1clayd.shop": {
+    "172.66.44.124": {
       "status": "down",
       "rtt_ms": null
     },
-    "5d0319t.nl7.h1clayd.click": {
+    "172.67.195.79": {
       "status": "down",
       "rtt_ms": null
     },
-    "717252g.nl8.h1clayd.click": {
+    "104.21.54.6": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.25.193.8": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.12.54": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.178.143": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "103.229.31.44": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "working.betti1.workers.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.163.124": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.170.172": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.130.187": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.83.84": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.204.145": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.96.94": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.3.133": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.93.170": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.177.146": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.47.18": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.7.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "aslanbilit.ir": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.73.135": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.156.116": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "dry-snow-82af.xncncnxnnsnz.workers.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.14.123": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.174.198": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "118.151.222.66": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "1.226.227.169": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.250.246": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.65.56": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.1.1": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.67.89": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.27.56.173": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.96.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "panel-silence.snqko10.workers.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.75.172": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.13.229": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.196.248": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "spacex.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "789156.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.15.138": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.24.210.142": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.27.124.133": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.40.114": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.6.109": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.14.111": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.96.9": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.84.167": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.47.123": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cctvhikvision.center": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.26.0.1": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "irfsa.ir": {
       "status": "down",
       "rtt_ms": null
     }
