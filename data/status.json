@@ -1,370 +1,430 @@
 {
-  "last_update": "2026-12-13T06:57:13.584452",
-  "total": 91,
+  "last_update": "2026-12-13T22:28:25.727843",
+  "total": 106,
   "up": 0,
-  "down": 91,
+  "down": 106,
   "results": {
-    "cfnode-11ivy8.pages.dev": {
+    "104.21.28.121": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.25.0.1": {
+    "3.169.84.61": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.20.62.55": {
+    "k1.7777198.xyz": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.108.4": {
+    "k4.huangshang.hidns.co": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.18.8.246": {
+    "c2.j-8.de5.net": {
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.97.6": {
+    "s9.huangshang.hidns.co": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.26.12.31": {
+    "t8.x8h.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.18.13.229": {
+    "d0.20260922-7.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.160.192": {
+    "m4.taipei101.cv": {
       "status": "down",
       "rtt_ms": null
     },
-    "k9-85j.pages.dev": {
+    "v9.x99999999x-i.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.20.22.159": {
+    "b8.000097x.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.18.26.217": {
+    "qqqqqqq.33-02.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "floral-grass-aa1e.dianawpewpek1.workers.dev": {
+    "n5.2034.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.27.204.44": {
+    "v1.x99999999x-r.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "shuviu.de": {
+    "h7.y3o.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "www.visa.com.sg": {
+    "a2.0oo00.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "fans.liverpool.qzz.io": {
+    "a6.0oo00.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "vless4.gem-audio2.us.ci": {
+    "n9.0sg.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "nuclear.us.kg": {
+    "v2.x99999999x-i.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "cf.090227.xyz": {
+    "n3.0sg.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.24.255.191": {
+    "y9.00000063.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.76.230": {
+    "v2.x99999999x-r.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.66.44.78": {
+    "s8.huangshang.hidns.co": {
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.97.0": {
+    "n8.0sg.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "6izx53eiuuzs.sandy-canyon-9143.workers.dev": {
+    "d2.20260922-7.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.19.124": {
+    "m2.fi-5.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.74.177": {
+    "x5.000016.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.74.214": {
+    "b2.j-7.de5.net": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.231.123": {
+    "ddddd.044444444.xyz": {
       "status": "down",
       "rtt_ms": null
     },
-    "14f7f5f0.mrbl69black.pages.dev": {
+    "b9.x-xxx-01.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "64.6.65.6": {
+    "u2.iran.kz.ci": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.167.179": {
+    "v6.x99999999x-i.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "www.visa.com": {
+    "x3.000016.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.141.182": {
+    "d3.20260922-7.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "kclx.eu.org": {
+    "y1.xxxx-i-1.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.77.142": {
+    "u3.000000801.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.32.240": {
+    "d7.20260721-39c4-42b7-a359-df96c5678129.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "super-union-c1de.tyjdt4yy.workers.dev": {
+    "h7.iran.pvf.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.20.30.179": {
+    "h0.1xu.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.66.44.124": {
+    "n0.0sg.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.195.79": {
+    "m0.taipei101.cv": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.54.6": {
+    "m1.taipei101.cv": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.25.193.8": {
+    "172.67.146.30": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.26.12.54": {
+    "v8.x99999999x-i.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.178.143": {
+    "h0.y3o.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "103.229.31.44": {
+    "b6.000097x.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "working.betti1.workers.dev": {
+    "v8.x99999999x-r.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.163.124": {
+    "z4.10x-xxx-05.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.66.170.172": {
+    "k6.7777198.xyz": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.130.187": {
+    "y9.xxxx-i-1.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.18.83.84": {
+    "104.21.91.142": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.204.145": {
+    "s5.huangshang.hidns.co": {
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.96.94": {
+    "m3.taipei101.cv": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.3.133": {
+    "m5.taipei101.cv": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.93.170": {
+    "3.66-02.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.177.146": {
+    "h3.y3o.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.66.47.18": {
+    "x6.000016.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.26.7.3": {
+    "x7.000016.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "aslanbilit.ir": {
+    "qqqq.3hi.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.73.135": {
+    "x9.000016.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.156.116": {
+    "t4.x99999999x-o.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "dry-snow-82af.xncncnxnnsnz.workers.dev": {
+    "t5.x99999999x-o.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.14.123": {
+    "y5.411111111.xyz": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.174.198": {
+    "us.airchess.online": {
       "status": "down",
       "rtt_ms": null
     },
-    "118.151.222.66": {
+    "b5.x-xxx-01.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "1.226.227.169": {
+    "n2.0000666.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "162.159.250.246": {
+    "ch2-7.00000065.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.65.56": {
+    "u0.iran.xyz.ci": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.18.1.1": {
+    "d1.20260922-7.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.67.89": {
+    "qqqqqqq.3hi.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.27.56.173": {
+    "m9.taipei101.cv": {
       "status": "down",
       "rtt_ms": null
     },
-    "stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev": {
+    "ustv.hkdsync.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.96.3": {
+    "s6.huangshang.hidns.co": {
       "status": "down",
       "rtt_ms": null
     },
-    "panel-silence.snqko10.workers.dev": {
+    "k5.7777198.xyz": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.75.172": {
+    "n6.0sg.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.13.229": {
+    "n1.0sg.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.66.196.248": {
+    "y3.xxxx-i-1.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "spacex.com": {
+    "b2.000097x.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "789156.xyz": {
+    "h5.y3o.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.26.15.138": {
+    "f0.w-2.de5.net": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.24.210.142": {
+    "y2.411111111.xyz": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.27.124.133": {
+    "45.131.4.255": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.18.40.114": {
+    "t7.x8h.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.26.6.109": {
+    "a1.0oo00.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.26.14.111": {
+    "k3.7777198.xyz": {
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.96.9": {
+    "u9.00000060.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.84.167": {
+    "b8.w-6.de5.net": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.66.47.123": {
+    "y4.411111111.xyz": {
       "status": "down",
       "rtt_ms": null
     },
-    "cctvhikvision.center": {
+    "m9.fi-5.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.26.0.1": {
+    "v4.x99999999x-i.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     },
-    "irfsa.ir": {
+    "h1.y3o.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "d5.20260922-7.ccwu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "b4.j-7.de5.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "x1.000016.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "u8.y29o.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "y6.xxxx-i-1.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "t3.x99999999x-o.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "n2.0sg.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "u5.iran.xyz.ci": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "v9.x99999999x-r.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.145.43": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "t7.x99999999x-o.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "m2.taipei101.cv": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "b7.j-7.de5.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "u6.iran.xyz.ci": {
       "status": "down",
       "rtt_ms": null
     }
