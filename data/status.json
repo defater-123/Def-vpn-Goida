@@ -1,306 +1,102 @@
 {
-  "last_update": "2026-12-14T10:05:40.034231",
-  "total": 75,
+  "last_update": "2026-12-15T07:35:35.041965",
+  "total": 24,
   "up": 0,
-  "down": 75,
+  "down": 24,
   "results": {
-    "185.148.14.127": {
+    "167.17.64.42": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.202.107.109": {
+    "194.87.227.156": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.138.33": {
+    "62.93.166.155": {
       "status": "down",
       "rtt_ms": null
     },
-    "working.amkg1566.workers.dev": {
+    "140.225.209.136": {
       "status": "down",
       "rtt_ms": null
     },
-    "ustv.hkdsync.com": {
+    "31.58.191.140": {
       "status": "down",
       "rtt_ms": null
     },
-    "nl17.h1cloud.net": {
+    "104.16.117.43": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.7.70": {
+    "196.198.111.244": {
       "status": "down",
       "rtt_ms": null
     },
-    "208.123.119.252": {
+    "45.88.182.51": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.64.150.13": {
+    "138.16.160.132": {
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.98.0": {
+    "172.99.189.133": {
       "status": "down",
       "rtt_ms": null
     },
-    "3.169.84.61": {
+    "48.102.246.82": {
       "status": "down",
       "rtt_ms": null
     },
-    "proxy.csctvawtfagent.com": {
+    "62.93.166.168": {
       "status": "down",
       "rtt_ms": null
     },
-    "y3.411111111.xyz": {
+    "138.16.185.27": {
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.99.137": {
+    "200.165.226.254": {
       "status": "down",
       "rtt_ms": null
     },
-    "c2.j-8.de5.net": {
+    "191.217.215.228": {
       "status": "down",
       "rtt_ms": null
     },
-    "saas.sin.fan": {
+    "82.40.62.137": {
       "status": "down",
       "rtt_ms": null
     },
-    "f4.w-2.de5.net": {
+    "196.198.111.197": {
       "status": "down",
       "rtt_ms": null
     },
-    "d2.20260721-39c4-42b7-a359-df96c5678129.ccwu.cc": {
+    "139.100.213.31": {
       "status": "down",
       "rtt_ms": null
     },
-    "b0.iran.pvf.cc": {
+    "rrr.260920-006.ccwu.cc": {
       "status": "down",
       "rtt_ms": null
     },
-    "u3.000000801.kdns.fr": {
+    "leviko-se2967.shopingggg.ir": {
       "status": "down",
       "rtt_ms": null
     },
-    "185.217.108.150": {
+    "165.231.104.218": {
       "status": "down",
       "rtt_ms": null
     },
-    "103.136.185.205": {
+    "167.17.64.176": {
       "status": "down",
       "rtt_ms": null
     },
-    "141.193.213.20": {
+    "78.232.128.63": {
       "status": "down",
       "rtt_ms": null
     },
-    "198.46.187.31": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.24.9.103": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "42.200.173.250": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.254.3": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "m4.taipei101.cv": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "60.246.9.58": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.10.9": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.130.231.153": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cf.meiqiu816.top": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "31.43.179.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "r2.w-9.de5.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "r0.w-9.de5.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "f6.w-2.de5.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "b2.j-7.de5.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.145.43": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "r9.w-5.de5.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.157.48": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.150.205": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.74.177": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.131.4.255": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.139.193": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.152.118": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "k2.7777198.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "b1.j-7.de5.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "216.144.233.50": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "b5.j-7.de5.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "lay-prairie-corporation-lines.trycloudflare.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "b4.j-7.de5.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "b1.iran.pvf.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "b3.j-7.de5.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "d0.20260721-39c4-42b7-a359-df96c5678129.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.10.48": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "3.66-02.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "qqqqqqq.33-02.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.26.14.111": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "d8.20260721-39c4-42b7-a359-df96c5678129.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "185.148.14.142": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "82.115.31.32": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.3.81": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "r4.w-9.de5.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "46.202.82.139": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "b7.j-7.de5.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "d9.20260721-39c4-42b7-a359-df96c5678129.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "35.206.250.97": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "103.56.219.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "c0.j-8.de5.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.145.145": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "k8.7777198.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "20.94.203.228": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "n6.x99999999x-s.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "f7.w-2.de5.net": {
+    "1c.hlclub.tech": {
       "status": "down",
       "rtt_ms": null
     }
