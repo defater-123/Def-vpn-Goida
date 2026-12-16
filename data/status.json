@@ -1,54 +1,54 @@
 {
-  "last_update": "2026-12-15T07:35:35.041965",
-  "total": 24,
+  "last_update": "2026-12-16T03:10:05.330153",
+  "total": 32,
   "up": 0,
-  "down": 24,
+  "down": 32,
   "results": {
-    "167.17.64.42": {
+    "43.165.5.26": {
       "status": "down",
       "rtt_ms": null
     },
-    "194.87.227.156": {
+    "94.183.167.25": {
       "status": "down",
       "rtt_ms": null
     },
-    "62.93.166.155": {
+    "89.105.208.118": {
       "status": "down",
       "rtt_ms": null
     },
-    "140.225.209.136": {
+    "186.241.190.7": {
       "status": "down",
       "rtt_ms": null
     },
-    "31.58.191.140": {
+    "104.16.7.70": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.117.43": {
+    "196.240.125.197": {
       "status": "down",
       "rtt_ms": null
     },
-    "196.198.111.244": {
+    "lay-prairie-corporation-lines.trycloudflare.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "45.88.182.51": {
+    "91.132.190.191": {
       "status": "down",
       "rtt_ms": null
     },
-    "138.16.160.132": {
+    "45.8.147.155": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.99.189.133": {
+    "87.82.206.16": {
       "status": "down",
       "rtt_ms": null
     },
-    "48.102.246.82": {
+    "93.152.211.149": {
       "status": "down",
       "rtt_ms": null
     },
-    "62.93.166.168": {
+    "13.143.184.179": {
       "status": "down",
       "rtt_ms": null
     },
@@ -56,35 +56,51 @@
       "status": "down",
       "rtt_ms": null
     },
-    "200.165.226.254": {
+    "31.59.197.38": {
       "status": "down",
       "rtt_ms": null
     },
-    "191.217.215.228": {
+    "172.99.189.133": {
       "status": "down",
       "rtt_ms": null
     },
-    "82.40.62.137": {
+    "passgertuntls04.passershopir9803.top": {
       "status": "down",
       "rtt_ms": null
     },
-    "196.198.111.197": {
+    "velaroorts.ir": {
       "status": "down",
       "rtt_ms": null
     },
-    "139.100.213.31": {
+    "gm.omgcloud.ru": {
       "status": "down",
       "rtt_ms": null
     },
-    "rrr.260920-006.ccwu.cc": {
+    "40.jetsurfnetwork.ru": {
       "status": "down",
       "rtt_ms": null
     },
-    "leviko-se2967.shopingggg.ir": {
+    "cloud-de04.dynv6.net": {
       "status": "down",
       "rtt_ms": null
     },
-    "165.231.104.218": {
+    "62.93.166.168": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "138.16.160.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.95.232.233": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "158.173.198.7": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "62.93.166.155": {
       "status": "down",
       "rtt_ms": null
     },
@@ -92,11 +108,27 @@
       "status": "down",
       "rtt_ms": null
     },
-    "78.232.128.63": {
+    "165.231.104.220": {
       "status": "down",
       "rtt_ms": null
     },
-    "1c.hlclub.tech": {
+    "91.196.162.174": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "82.40.62.137": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.231.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "167.17.64.42": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "app-sh-8.worlds-aii-agents.com": {
       "status": "down",
       "rtt_ms": null
     }
