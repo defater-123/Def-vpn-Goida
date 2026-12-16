@@ -1,42 +1,10 @@
 {
-  "last_update": "2026-12-16T14:13:31.856493",
-  "total": 12,
+  "last_update": "2026-12-16T22:11:35.555216",
+  "total": 18,
   "up": 0,
-  "down": 12,
+  "down": 18,
   "results": {
-    "186.241.190.7": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "62.93.166.168": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "167.17.64.176": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "fast-route-4aa49d-gw.staging-api-05a87c.workers.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "62.93.166.155": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.145.56.45": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.99.189.133": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "138.16.185.27": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "82.40.62.137": {
       "status": "down",
       "rtt_ms": null
     },
@@ -44,11 +12,67 @@
       "status": "down",
       "rtt_ms": null
     },
-    "167.17.64.42": {
+    "87.82.206.16": {
       "status": "down",
       "rtt_ms": null
     },
-    "saas.sin.fan": {
+    "82.40.62.137": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13.143.184.179": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "87.82.61.106": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "138.16.160.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "178.83.209.106": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.145.43": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "62.93.166.168": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "87.86.208.16": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "158.173.197.7": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "186.241.190.7": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "82.153.62.115": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "138.16.185.27": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "plk.milas.click": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "zibanabz.jonsonvip.ir": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "gm.omgcloud.ru": {
       "status": "down",
       "rtt_ms": null
     }
