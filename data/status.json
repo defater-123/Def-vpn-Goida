@@ -1,98 +1,18 @@
 {
-  "last_update": "2026-12-17T08:39:11.344143",
-  "total": 27,
+  "last_update": "2026-12-17T15:21:33.617349",
+  "total": 15,
   "up": 0,
-  "down": 27,
+  "down": 15,
   "results": {
-    "217.217.212.52": {
+    "82.153.62.179": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.7.70": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.145.145": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.145.56.45": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "186.241.190.7": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.157.48": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "158.173.197.7": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "167.17.64.42": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.117.43": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.74.177": {
+    "158.173.198.7": {
       "status": "down",
       "rtt_ms": null
     },
     "82.153.62.115": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "212.80.221.206": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.99.189.133": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.49.72": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "138.16.185.27": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "191.217.215.228": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "144.31.157.93": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "43.165.5.26": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "139.100.213.31": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "leviko-de0928.shopingggg.ir": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "84.32.215.106": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.150.205": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "62.93.166.155": {
       "status": "down",
       "rtt_ms": null
     },
@@ -104,11 +24,43 @@
       "status": "down",
       "rtt_ms": null
     },
-    "45.8.147.155": {
+    "178.83.209.106": {
       "status": "down",
       "rtt_ms": null
     },
-    "zibanabz.jonsonvip.ir": {
+    "62.93.166.168": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "87.86.208.16": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "154.197.64.252": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "64.204.147.124": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "202.50.253.106": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "82.153.62.88": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.135.235.255": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "202.50.253.133": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "leviko-tj8457.shopingggg.ir": {
       "status": "down",
       "rtt_ms": null
     }
