@@ -1,22 +1,14 @@
 {
-  "last_update": "2026-12-17T15:21:33.617349",
+  "last_update": "2026-12-17T19:49:44.453175",
   "total": 15,
   "up": 0,
   "down": 15,
   "results": {
-    "82.153.62.179": {
+    "178.83.209.106": {
       "status": "down",
       "rtt_ms": null
     },
-    "158.173.198.7": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "82.153.62.115": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "87.82.206.16": {
+    "64.204.147.124": {
       "status": "down",
       "rtt_ms": null
     },
@@ -24,11 +16,27 @@
       "status": "down",
       "rtt_ms": null
     },
-    "178.83.209.106": {
+    "82.153.62.115": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "202.50.253.133": {
       "status": "down",
       "rtt_ms": null
     },
     "62.93.166.168": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "82.153.62.88": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "158.173.198.7": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "202.50.253.106": {
       "status": "down",
       "rtt_ms": null
     },
@@ -40,15 +48,7 @@
       "status": "down",
       "rtt_ms": null
     },
-    "64.204.147.124": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "202.50.253.106": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "82.153.62.88": {
+    "87.82.206.16": {
       "status": "down",
       "rtt_ms": null
     },
@@ -56,7 +56,7 @@
       "status": "down",
       "rtt_ms": null
     },
-    "202.50.253.133": {
+    "82.153.62.179": {
       "status": "down",
       "rtt_ms": null
     },
