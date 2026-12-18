@@ -1,22 +1,62 @@
 {
-  "last_update": "2026-12-18T02:16:48.235617",
-  "total": 70,
+  "last_update": "2026-12-18T08:31:42.979812",
+  "total": 60,
   "up": 0,
-  "down": 70,
+  "down": 60,
   "results": {
-    "217.60.190.159": {
+    "188.114.98.0": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.31.201": {
+    "172.66.0.118": {
       "status": "down",
       "rtt_ms": null
     },
-    "qqqqqqqq.99944444.xyz": {
+    "190.93.245.187": {
       "status": "down",
       "rtt_ms": null
     },
-    "debrd.hiddenmedia.pw": {
+    "104.17.145.43": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.150.205": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "151.242.31.151": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.19.49.72": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "93.177.115.16": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "68.67.199.16": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.247.113": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.130.234": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "68.67.199.160": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.152.118": {
       "status": "down",
       "rtt_ms": null
     },
@@ -24,15 +64,7 @@
       "status": "down",
       "rtt_ms": null
     },
-    "n7.x99999999x-s.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "rrr.260920-006.ccwu.cc": {
+    "www.shopify.com": {
       "status": "down",
       "rtt_ms": null
     },
@@ -40,119 +72,11 @@
       "status": "down",
       "rtt_ms": null
     },
-    "sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+    "c53d64t.fi17.mirabelt.icu": {
       "status": "down",
       "rtt_ms": null
     },
-    "ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "19636dx.pl15.hollins.pics": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ba59b8x.nl15.fenwould.pics": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "n0.x99999999x-s.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "n1.x99999999x-s.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "dd.260920-1.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ddddddd.260920-1.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u9.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u1.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "rrrrr.r0-4.cc.cd": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.131.4.255": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ssss.22299999.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.139.193": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "n5.x99999999x-s.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u0.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "n2.x99999999x-s.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "rrrrrrrr.260920-006.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "bbbbbb.1111-08.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u3.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ba59b8x.nl9.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "lay-prairie-corporation-lines.trycloudflare.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "55661dt.nl26.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "a5f590g.nl15.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "rr.r0-4.cc.cd": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "55661dt.nl9.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ddddd.r0-6.cc.cd": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "r.r0-4.cc.cd": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "gm.omgcloud.ru": {
+    "saas.sin.fan": {
       "status": "down",
       "rtt_ms": null
     },
@@ -160,99 +84,35 @@
       "status": "down",
       "rtt_ms": null
     },
-    "us01.node.qixi.best": {
+    "172.66.0.1": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.79.7": {
+    "54.192.137.61": {
       "status": "down",
       "rtt_ms": null
     },
-    "q.99944444.xyz": {
+    "190.93.244.166": {
       "status": "down",
       "rtt_ms": null
     },
-    "55661dt.nl15.hopnode.icu": {
+    "77.232.140.7": {
       "status": "down",
       "rtt_ms": null
     },
-    "ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+    "68.67.199.52": {
       "status": "down",
       "rtt_ms": null
     },
-    "n4.x99999999x-s.kdns.fr": {
+    "149.245.214.232": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.79.73": {
+    "104.16.7.70": {
       "status": "down",
       "rtt_ms": null
     },
-    "hong-size-half-pdt.trycloudflare.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u7.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "xxxxx.rr-0h.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "c53d64t.fi17.mirabelt.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u5.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u2.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "bbb.1111-08.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.145.145": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u4.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "151.242.31.142": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "s.22299999.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.62.185": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.138.38": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "sssssss.22299999.xyz": {
+    "104.18.89.52": {
       "status": "down",
       "rtt_ms": null
     },
@@ -260,27 +120,127 @@
       "status": "down",
       "rtt_ms": null
     },
-    "ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+    "172.66.44.78": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.1.246": {
+    "104.17.145.145": {
       "status": "down",
       "rtt_ms": null
     },
-    "ddddddd.r0-6.cc.cd": {
+    "104.24.9.103": {
       "status": "down",
       "rtt_ms": null
     },
-    "55661dt.nl15.fenwould.pics": {
+    "162.159.152.4": {
       "status": "down",
       "rtt_ms": null
     },
-    "bbbbb.1111-08.ccwu.cc": {
+    "104.18.40.171": {
       "status": "down",
       "rtt_ms": null
     },
-    "n6.x99999999x-s.kdns.fr": {
+    "104.21.71.249": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.73.213": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.66.102.11": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.141.182": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "55661dt.nl26.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.172.155": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.135.235.255": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "154.197.64.252": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "68.67.199.178": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.43.206.16": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.150.248": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.68.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.3.81": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "8.6.112.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.speedtest.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "207.210.125.7": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "epam.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "68.67.199.151": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "a2c.ir": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "tn1r.eu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "55661dt.nl9.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.xiaoshuofen.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.74.177": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.138.33": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.137": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "us01.node.qixi.best": {
       "status": "down",
       "rtt_ms": null
     }
