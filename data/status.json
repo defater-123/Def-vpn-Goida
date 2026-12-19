@@ -1,26 +1,114 @@
 {
-  "last_update": "2026-12-19T13:40:06.461983",
-  "total": 5,
-  "up": 4,
-  "down": 1,
+  "last_update": "2026-12-19T17:53:21.271497",
+  "total": 27,
+  "up": 0,
+  "down": 27,
   "results": {
+    "162.159.138.35": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.40.9": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.66.102.11": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "48.102.252.190": {
+      "status": "down",
+      "rtt_ms": null
+    },
     "172.67.159.162": {
-      "status": "up",
-      "rtt_ms": 1.89
+      "status": "down",
+      "rtt_ms": null
     },
-    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
-      "status": "up",
-      "rtt_ms": 2.05
+    "199.34.228.50": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "ghosts-spasm.quick-cdn.net": {
-      "status": "up",
-      "rtt_ms": 1.41
+    "68.67.199.25": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "202.50.253.124": {
-      "status": "up",
-      "rtt_ms": 98.2
+    "b6.w-6.de5.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "b8.000097x.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "h3.y3o.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "b6.000097x.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "55661dt.nl15.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "h1.y3o.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "x6.000016.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "x7.000016.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "v2.x99999999x-i.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "h7.y3o.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "x8.000016.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
     },
     "55661dt.nl9.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "55661dt.nl26.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "68.67.199.34": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "v8.x99999999x-i.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "n0.2034.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "v4.x99999999x-i.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "v6.x99999999x-i.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "x5.000016.kdns.fr": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "x3.000016.kdns.fr": {
       "status": "down",
       "rtt_ms": null
     }
