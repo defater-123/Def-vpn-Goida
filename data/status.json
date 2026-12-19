@@ -1,54 +1,26 @@
 {
-  "last_update": "2026-12-19T20:38:55.953762",
-  "total": 12,
-  "up": 10,
-  "down": 2,
+  "last_update": "2026-12-19T23:29:21.941463",
+  "total": 5,
+  "up": 0,
+  "down": 5,
   "results": {
-    "172.67.159.162": {
-      "status": "up",
-      "rtt_ms": 6.43
-    },
-    "188.114.98.0": {
-      "status": "up",
-      "rtt_ms": 5.95
-    },
-    "104.17.40.9": {
-      "status": "up",
-      "rtt_ms": 6.24
-    },
-    "162.159.138.35": {
-      "status": "up",
-      "rtt_ms": 5.88
-    },
-    "lay-prairie-corporation-lines.trycloudflare.com": {
-      "status": "up",
-      "rtt_ms": 6.16
-    },
-    "173.232.182.142": {
-      "status": "up",
-      "rtt_ms": 51.5
-    },
-    "173.232.182.70": {
-      "status": "up",
-      "rtt_ms": 51.4
-    },
-    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
-      "status": "up",
-      "rtt_ms": 6.05
-    },
     "18.66.102.11": {
-      "status": "up",
-      "rtt_ms": 142.0
-    },
-    "151.242.31.106": {
-      "status": "up",
-      "rtt_ms": 148.0
-    },
-    "ba59b8x.nl9.hopnode.icu": {
       "status": "down",
       "rtt_ms": null
     },
-    "55661dt.nl9.hopnode.icu": {
+    "172.67.159.162": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.231.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "199.34.228.50": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
       "status": "down",
       "rtt_ms": null
     }
