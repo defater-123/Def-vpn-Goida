@@ -1,262 +1,18 @@
 {
-  "last_update": "2026-12-18T23:12:56.846122",
-  "total": 72,
+  "last_update": "2026-12-19T02:05:45.168533",
+  "total": 25,
   "up": 0,
-  "down": 72,
+  "down": 25,
   "results": {
-    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
+    "176.65.151.208": {
       "status": "down",
       "rtt_ms": null
     },
-    "ss.22299999.xyz": {
+    "104.17.145.145": {
       "status": "down",
       "rtt_ms": null
     },
-    "c2.x-xxx-08.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "sss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "n1.x99999999x-s.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "n2.0sg.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "v9.x99999999x-r.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "bbbbb.1111-08.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u1.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ssssss.qw14.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "e.y9-00.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "rrrr.260920-006.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "q.bn-02.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "sssss.qw14.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "n8.x99999999x-s.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "qqqq.bn-02.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "dddddddd.rr89.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "rrrr.r0-4.cc.cd": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "r.r0-4.cc.cd": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ssss.22299999.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "qqqq.99944444.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "18.66.102.11": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.79.7": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "aaaaaaaa.333333331.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "dd.260920-1.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "bbbbbb.1111-08.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "4.vbp.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "n3.0sg.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "qqq.bn-02.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "qq.bn-02.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ddddd.rr89.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.62.185": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "xxxxxxxxx.rr-0h.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u6.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "rrr.260920-006.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ee.y9-00.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u4.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "rr.r0-4.cc.cd": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "sssssss.22299999.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "t7.x8h.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "aaaaaaa.333333331.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "c1.x-xxx-08.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "d.rr89.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "c9.x-xxx-08.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "qqqqqqqq.99944444.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "n4.x99999999x-s.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "z0.10x-xxx-05.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u2.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "xxxxx.rr-0h.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "v8.x99999999x-r.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.152.118": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u2.y29o.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u0.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "u5.000000805.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "n9.0sg.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "n8.0sg.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "sssssss.qw14.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.159.162": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "aaaaa.333333331.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "n0.x99999999x-s.kdns.fr": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.138.38": {
+    "54.192.137.60": {
       "status": "down",
       "rtt_ms": null
     },
@@ -264,31 +20,87 @@
       "status": "down",
       "rtt_ms": null
     },
-    "n4.0sg.kdns.fr": {
+    "104.16.231.132": {
       "status": "down",
       "rtt_ms": null
     },
-    "sss.qw14.kdns.fr": {
+    "172.64.150.205": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.31.201": {
+    "45.141.131.74": {
       "status": "down",
       "rtt_ms": null
     },
-    "n3.x99999999x-s.kdns.fr": {
+    "tajomk.co.uk": {
       "status": "down",
       "rtt_ms": null
     },
-    "ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+    "172.64.150.13": {
       "status": "down",
       "rtt_ms": null
     },
-    "ddddddd.260920-1.kdns.fr": {
+    "18.66.102.11": {
       "status": "down",
       "rtt_ms": null
     },
-    "u6.y29o.kdns.fr": {
+    "104.17.139.193": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.145.43": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "lay-prairie-corporation-lines.trycloudflare.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "s.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ba59b8x.nl15.fenwould.pics": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ws.holograms.media": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "f0d6a8t.fi11.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "sssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "55661dt.nl26.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "55661dt.nl9.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.152.118": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.7.70": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "55661dt.nl15.fenwould.pics": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ba59b8x.nl9.hopnode.icu": {
       "status": "down",
       "rtt_ms": null
     }
