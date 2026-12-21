@@ -1,20 +1,20 @@
 {
-  "last_update": "2026-12-21T16:10:38.604229",
+  "last_update": "2026-12-21T22:59:23.172376",
   "total": 4,
-  "up": 0,
-  "down": 4,
+  "up": 2,
+  "down": 2,
   "results": {
     "rangers-lawyer-intend-journalist.trycloudflare.com": {
       "status": "down",
       "rtt_ms": null
     },
     "188.114.99.137": {
-      "status": "down",
-      "rtt_ms": null
+      "status": "up",
+      "rtt_ms": 2.73
     },
     "lay-prairie-corporation-lines.trycloudflare.com": {
-      "status": "down",
-      "rtt_ms": null
+      "status": "up",
+      "rtt_ms": 2.21
     },
     "4d4f0et.ee5.tidalnest.shop": {
       "status": "down",
