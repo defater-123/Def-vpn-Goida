@@ -1,130 +1,98 @@
 {
-  "last_update": "2026-12-23T16:31:43.450305",
-  "total": 37,
-  "up": 26,
-  "down": 11,
+  "last_update": "2026-12-23T21:33:13.394812",
+  "total": 39,
+  "up": 23,
+  "down": 16,
   "results": {
-    "54.69.122.218": {
-      "status": "up",
-      "rtt_ms": 1.62
-    },
-    "172.67.159.162": {
-      "status": "up",
-      "rtt_ms": 6.52
-    },
     "188.114.98.0": {
       "status": "up",
-      "rtt_ms": 6.23
+      "rtt_ms": 7.35
     },
     "188.114.99.0": {
       "status": "up",
-      "rtt_ms": 6.63
+      "rtt_ms": 6.42
     },
-    "aws32-6220.ir-learn.com": {
+    "aws36-dec3.ir-learn.com": {
       "status": "up",
-      "rtt_ms": 118.0
+      "rtt_ms": 1.26
     },
-    "13.43.127.179": {
+    "172.67.159.162": {
       "status": "up",
-      "rtt_ms": 128.0
+      "rtt_ms": 6.64
     },
-    "202.50.253.70": {
+    "104.16.231.132": {
       "status": "up",
-      "rtt_ms": 169.0
+      "rtt_ms": 6.8
     },
-    "se.bvps.cloud": {
+    "aws27-a0b2.ir-learn.com": {
       "status": "up",
-      "rtt_ms": 152.0
+      "rtt_ms": 1.22
     },
-    "79.182.72.116": {
+    "lay-prairie-corporation-lines.trycloudflare.com": {
       "status": "up",
-      "rtt_ms": 204.0
+      "rtt_ms": 6.7
     },
-    "cli3281.de1-hk5.wcloud.su": {
+    "ws.holograms.media": {
       "status": "up",
-      "rtt_ms": 181.0
-    },
-    "cli3068.ch2-dlw31.wcloud.su": {
-      "status": "up",
-      "rtt_ms": 174.0
-    },
-    "52ca57t.fi25.corvelin.icu": {
-      "status": "up",
-      "rtt_ms": 156.0
-    },
-    "renderer-bridge-1-707.mirra.now": {
-      "status": "up",
-      "rtt_ms": 170.0
+      "rtt_ms": 6.58
     },
     "b5b930x.fi25.corvelin.icu": {
       "status": "up",
-      "rtt_ms": 156.0
+      "rtt_ms": 162.0
     },
-    "ad3b88t.se5.h1clayd.shop": {
+    "52ca57t.fi25.corvelin.icu": {
       "status": "up",
-      "rtt_ms": 192.0
+      "rtt_ms": 161.0
     },
     "188.114.97.6": {
       "status": "up",
-      "rtt_ms": 6.68
-    },
-    "82.41.162.192": {
-      "status": "up",
-      "rtt_ms": 174.0
-    },
-    "dh4vwwgmsx80v.cloudfront.net": {
-      "status": "up",
-      "rtt_ms": 8.06
-    },
-    "aws42-b672.ir-learn.com": {
-      "status": "up",
-      "rtt_ms": 138.0
-    },
-    "202.50.253.97": {
-      "status": "up",
-      "rtt_ms": 168.0
-    },
-    "104.17.70.206": {
-      "status": "up",
-      "rtt_ms": 6.97
-    },
-    "164.37.216.16": {
-      "status": "up",
-      "rtt_ms": 154.0
-    },
-    "e3b2d8x.ch1.h1clayd.click": {
-      "status": "up",
-      "rtt_ms": 176.0
-    },
-    "85ce30g.fi25.corvelin.icu": {
-      "status": "up",
-      "rtt_ms": 156.0
+      "rtt_ms": 6.52
     },
     "188.114.99.137": {
       "status": "up",
-      "rtt_ms": 6.44
+      "rtt_ms": 6.37
     },
-    "aws21-d83b.ir-learn.com": {
+    "74.117.196.16": {
       "status": "up",
-      "rtt_ms": 59.8
+      "rtt_ms": 25.0
     },
-    "494bbfx.de38.lindqvist.icu": {
-      "status": "down",
-      "rtt_ms": null
+    "se.bvps.cloud": {
+      "status": "up",
+      "rtt_ms": 163.0
     },
-    "4d4f0et.ee5.tidalnest.shop": {
-      "status": "down",
-      "rtt_ms": null
+    "aws25-1c33.ir-learn.com": {
+      "status": "up",
+      "rtt_ms": 53.1
     },
-    "c739cet.pl15.hollins.pics": {
-      "status": "down",
-      "rtt_ms": null
+    "cli3211.ch2-dlw31.wcloud.su": {
+      "status": "up",
+      "rtt_ms": 176.0
     },
-    "19636dx.pl15.hollins.pics": {
-      "status": "down",
-      "rtt_ms": null
+    "dh4vwwgmsx80v.cloudfront.net": {
+      "status": "up",
+      "rtt_ms": 7.02
     },
-    "4cbbbbt.nl28.hopnode.icu": {
+    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
+      "status": "up",
+      "rtt_ms": 6.32
+    },
+    "172.66.40.229": {
+      "status": "up",
+      "rtt_ms": 6.65
+    },
+    "cf.meiqiu816.top": {
+      "status": "up",
+      "rtt_ms": 6.52
+    },
+    "e7331be64bb428269b9d0013.excloud.fun": {
+      "status": "up",
+      "rtt_ms": 176.0
+    },
+    "104.17.70.206": {
+      "status": "up",
+      "rtt_ms": 6.39
+    },
+    "c739cet.pl6.hopnode.icu": {
       "status": "down",
       "rtt_ms": null
     },
@@ -132,7 +100,23 @@
       "status": "down",
       "rtt_ms": null
     },
-    "b555a3t.de17.dunmore.icu": {
+    "b99f90x.es2.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "55661dt.nl15.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "19636dx.pl15.hollins.pics": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "79.182.72.116": {
+      "status": "up",
+      "rtt_ms": 198.0
+    },
+    "dc56f0g.pl6.hopnode.icu": {
       "status": "down",
       "rtt_ms": null
     },
@@ -140,7 +124,27 @@
       "status": "down",
       "rtt_ms": null
     },
-    "d3c3bdt.de38.lindqvist.icu": {
+    "ba59b8x.nl9.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "a5f590g.nl15.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "55661dt.nl26.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "4d4f0et.ee5.tidalnest.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "494bbfx.de38.lindqvist.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "b555a3t.de17.dunmore.icu": {
       "status": "down",
       "rtt_ms": null
     },
@@ -148,7 +152,11 @@
       "status": "down",
       "rtt_ms": null
     },
-    "connect.vexvpn.dynv6.net": {
+    "59200et.es2.marrowby.pics": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "55661dt.nl15.fenwould.pics": {
       "status": "down",
       "rtt_ms": null
     }
