@@ -1,170 +1,10 @@
 {
-  "last_update": "2026-12-24T01:52:41.021009",
-  "total": 46,
+  "last_update": "2026-12-24T07:58:22.939740",
+  "total": 54,
   "up": 0,
-  "down": 46,
+  "down": 54,
   "results": {
-    "172.66.40.229": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.3": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.0.87": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "13.249.26.106": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.137": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "172.67.159.162": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.84.217": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "se.bvps.cloud": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "daa92e0e9a3f276b529e6a07.excloud.fun": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "b5b930x.fi25.corvelin.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "dc56f0g.pl6.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "c739cet.pl6.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cli3068.ch2-dlw31.wcloud.su": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "backend.sakhweb.fyi": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cli3211.ch2-dlw31.wcloud.su": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "api.mskvibe.fyi": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "b555a3t.de17.dunmore.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "e3b2d8x.ch1.h1clayd.click": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "unpkg.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "185.166.196.245": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "79.182.72.116": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "82.41.162.187": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cf.meiqiu816.top": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "app.streamru19.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "dad711b3142c029c8dafed1a.excloud.fun": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cc74a7x.pl14.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "3.174.10.126": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "144.31.129.202": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "77.90.11.152": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "4d4958x.lt2.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "dh4vwwgmsx80v.cloudfront.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.70.206": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cli3199.gb2-dkads.wcloud.su": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "web.mskmarketing.bond": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "12c3cdg.de26.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ws.holograms.media": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "153.76.190.48": {
       "status": "down",
       "rtt_ms": null
     },
@@ -172,19 +12,211 @@
       "status": "down",
       "rtt_ms": null
     },
+    "188.114.97.6": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "se.bvps.cloud": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.40.229": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.86.86.145": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "8.6.112.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "93.115.24.245": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.232.109": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "dh4vwwgmsx80v.cloudfront.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "22efdct.de38.lindqvist.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
     "85ce30g.fi25.corvelin.icu": {
       "status": "down",
       "rtt_ms": null
     },
-    "19636dx.pl6.hopnode.icu": {
+    "b5b930x.fi25.corvelin.icu": {
       "status": "down",
       "rtt_ms": null
     },
-    "5f3c83g.pl14.hopnode.icu": {
+    "64fcdag.nl28.kettlemoor.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "9a7c6ct.msk5.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "59200et.es2.marrowby.pics": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "b99f90x.es2.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "e3b2d8x.ch1.h1clayd.click": {
       "status": "down",
       "rtt_ms": null
     },
     "52ca57t.fi25.corvelin.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "185.223.57.104": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13.249.26.106": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "b668cag.nl26.kettlemoor.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cli3199.gb2-dkads.wcloud.su": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "19636dx.pl15.hollins.pics": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "5889fet.es18.fenwould.pics": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "4cbbbbt.nl28.kettlemoor.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "154.197.64.252": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.137": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13a9c6t.de3.brisbyne.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "eaf8a1x.es18.fenwould.pics": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "a35dd1t.us14.garnetvale.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "4d4f0et.ee5.tidalnest.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "108.138.245.120": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "39fa1bx.nl28.kettlemoor.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "64fcdag.nl28.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "dc56f0g.pl15.hollins.pics": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "55661dt.nl9.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cli3211.ch2-dlw31.wcloud.su": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "3.174.10.126": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.84.217": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "b99f90x.es2.marrowby.pics": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "79.182.72.116": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.135.235.255": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "3ac64dg.msk5.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "55661dt.nl15.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.89.107.189": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "d3c3bdt.de38.lindqvist.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.19.173.68": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "saas.sin.fan": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "5852aax.pl7.fernpath.top": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "4cbbbbt.nl28.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "39fa1bx.nl28.hopnode.icu": {
       "status": "down",
       "rtt_ms": null
     }
