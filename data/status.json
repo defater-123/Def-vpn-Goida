@@ -1,146 +1,78 @@
 {
-  "last_update": "2026-12-23T21:33:13.394812",
-  "total": 39,
-  "up": 23,
-  "down": 16,
+  "last_update": "2026-12-24T01:52:41.021009",
+  "total": 46,
+  "up": 0,
+  "down": 46,
   "results": {
-    "188.114.98.0": {
-      "status": "up",
-      "rtt_ms": 7.35
+    "172.66.40.229": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.0.87": {
+      "status": "down",
+      "rtt_ms": null
     },
     "188.114.99.0": {
-      "status": "up",
-      "rtt_ms": 6.42
+      "status": "down",
+      "rtt_ms": null
     },
-    "aws36-dec3.ir-learn.com": {
-      "status": "up",
-      "rtt_ms": 1.26
-    },
-    "172.67.159.162": {
-      "status": "up",
-      "rtt_ms": 6.64
-    },
-    "104.16.231.132": {
-      "status": "up",
-      "rtt_ms": 6.8
-    },
-    "aws27-a0b2.ir-learn.com": {
-      "status": "up",
-      "rtt_ms": 1.22
-    },
-    "lay-prairie-corporation-lines.trycloudflare.com": {
-      "status": "up",
-      "rtt_ms": 6.7
-    },
-    "ws.holograms.media": {
-      "status": "up",
-      "rtt_ms": 6.58
-    },
-    "b5b930x.fi25.corvelin.icu": {
-      "status": "up",
-      "rtt_ms": 162.0
-    },
-    "52ca57t.fi25.corvelin.icu": {
-      "status": "up",
-      "rtt_ms": 161.0
-    },
-    "188.114.97.6": {
-      "status": "up",
-      "rtt_ms": 6.52
+    "13.249.26.106": {
+      "status": "down",
+      "rtt_ms": null
     },
     "188.114.99.137": {
-      "status": "up",
-      "rtt_ms": 6.37
+      "status": "down",
+      "rtt_ms": null
     },
-    "74.117.196.16": {
-      "status": "up",
-      "rtt_ms": 25.0
+    "172.67.159.162": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.84.217": {
+      "status": "down",
+      "rtt_ms": null
     },
     "se.bvps.cloud": {
-      "status": "up",
-      "rtt_ms": 163.0
-    },
-    "aws25-1c33.ir-learn.com": {
-      "status": "up",
-      "rtt_ms": 53.1
-    },
-    "cli3211.ch2-dlw31.wcloud.su": {
-      "status": "up",
-      "rtt_ms": 176.0
-    },
-    "dh4vwwgmsx80v.cloudfront.net": {
-      "status": "up",
-      "rtt_ms": 7.02
-    },
-    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
-      "status": "up",
-      "rtt_ms": 6.32
-    },
-    "172.66.40.229": {
-      "status": "up",
-      "rtt_ms": 6.65
-    },
-    "cf.meiqiu816.top": {
-      "status": "up",
-      "rtt_ms": 6.52
-    },
-    "e7331be64bb428269b9d0013.excloud.fun": {
-      "status": "up",
-      "rtt_ms": 176.0
-    },
-    "104.17.70.206": {
-      "status": "up",
-      "rtt_ms": 6.39
-    },
-    "c739cet.pl6.hopnode.icu": {
       "status": "down",
       "rtt_ms": null
     },
-    "dc56f0g.pl15.hollins.pics": {
+    "daa92e0e9a3f276b529e6a07.excloud.fun": {
       "status": "down",
       "rtt_ms": null
     },
-    "b99f90x.es2.hopnode.icu": {
+    "b5b930x.fi25.corvelin.icu": {
       "status": "down",
       "rtt_ms": null
-    },
-    "55661dt.nl15.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "19636dx.pl15.hollins.pics": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "79.182.72.116": {
-      "status": "up",
-      "rtt_ms": 198.0
     },
     "dc56f0g.pl6.hopnode.icu": {
       "status": "down",
       "rtt_ms": null
     },
-    "19636dx.pl6.hopnode.icu": {
+    "c739cet.pl6.hopnode.icu": {
       "status": "down",
       "rtt_ms": null
     },
-    "ba59b8x.nl9.hopnode.icu": {
+    "cli3068.ch2-dlw31.wcloud.su": {
       "status": "down",
       "rtt_ms": null
     },
-    "a5f590g.nl15.hopnode.icu": {
+    "backend.sakhweb.fyi": {
       "status": "down",
       "rtt_ms": null
     },
-    "55661dt.nl26.hopnode.icu": {
+    "cli3211.ch2-dlw31.wcloud.su": {
       "status": "down",
       "rtt_ms": null
     },
-    "4d4f0et.ee5.tidalnest.shop": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "494bbfx.de38.lindqvist.icu": {
+    "api.mskvibe.fyi": {
       "status": "down",
       "rtt_ms": null
     },
@@ -148,15 +80,111 @@
       "status": "down",
       "rtt_ms": null
     },
-    "55661dt.nl9.hopnode.icu": {
+    "e3b2d8x.ch1.h1clayd.click": {
       "status": "down",
       "rtt_ms": null
     },
-    "59200et.es2.marrowby.pics": {
+    "unpkg.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "55661dt.nl15.fenwould.pics": {
+    "185.166.196.245": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "79.182.72.116": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "82.41.162.187": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.6": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cf.meiqiu816.top": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "app.streamru19.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "dad711b3142c029c8dafed1a.excloud.fun": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cc74a7x.pl14.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "3.174.10.126": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "144.31.129.202": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "77.90.11.152": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "4d4958x.lt2.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "dh4vwwgmsx80v.cloudfront.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.70.206": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cli3199.gb2-dkads.wcloud.su": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "web.mskmarketing.bond": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "12c3cdg.de26.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ws.holograms.media": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "153.76.190.48": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "e7331be64bb428269b9d0013.excloud.fun": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "85ce30g.fi25.corvelin.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "19636dx.pl6.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "5f3c83g.pl14.hopnode.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "52ca57t.fi25.corvelin.icu": {
       "status": "down",
       "rtt_ms": null
     }
