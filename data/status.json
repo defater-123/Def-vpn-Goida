@@ -1,94 +1,10 @@
 {
-  "last_update": "2026-12-24T15:21:56.349309",
-  "total": 50,
+  "last_update": "2026-12-24T20:44:31.893670",
+  "total": 54,
   "up": 0,
-  "down": 50,
+  "down": 54,
   "results": {
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.137": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "13.249.26.106": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.70.206": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "se.bvps.cloud": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.0.87": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.159.162": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "108.138.245.120": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "108.138.245.45": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "4d4f0et.ee5.tidalnest.shop": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "f490dex.de3.brisbyne.shop": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "b99f90x.es2.marrowby.pics": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "c739cet.pl6.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "5f3c83g.pl14.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "5852aax.pl7.fernpath.top": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "13a9c6t.de3.brisbyne.shop": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "59200et.es2.marrowby.pics": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "dh4vwwgmsx80v.cloudfront.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ba59b8x.nl9.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "185.223.57.104": {
+    "111.88.82.43": {
       "status": "down",
       "rtt_ms": null
     },
@@ -96,55 +12,63 @@
       "status": "down",
       "rtt_ms": null
     },
-    "ws.holograms.media": {
+    "172.67.159.162": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.84.217": {
+    "www.hubspot.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "ba59b8x.nl15.fenwould.pics": {
+    "104.21.83.94": {
       "status": "down",
       "rtt_ms": null
     },
-    "79.182.72.114": {
+    "172.64.150.17": {
       "status": "down",
       "rtt_ms": null
     },
-    "179.236.128.14": {
+    "104.18.94.238": {
       "status": "down",
       "rtt_ms": null
     },
-    "b555a3t.de17.dunmore.icu": {
+    "172.64.156.164": {
       "status": "down",
       "rtt_ms": null
     },
-    "108.138.245.49": {
+    "162.159.152.69": {
       "status": "down",
       "rtt_ms": null
     },
-    "494bbfx.de38.lindqvist.icu": {
+    "www.garmin.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "ba59b8x.nl15.hopnode.icu": {
+    "104.18.37.154": {
       "status": "down",
       "rtt_ms": null
     },
-    "6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir": {
+    "104.17.157.168": {
       "status": "down",
       "rtt_ms": null
     },
-    "b99f90x.es2.hopnode.icu": {
+    "172.64.152.138": {
       "status": "down",
       "rtt_ms": null
     },
-    "e3b2d8x.ch1.h1clayd.click": {
+    "se.bvps.cloud": {
       "status": "down",
       "rtt_ms": null
     },
-    "23a77bg.es2.marrowby.pics": {
+    "104.18.45.170": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cloudflare.182682.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "b4a5cag.al1.safetunn.shop": {
       "status": "down",
       "rtt_ms": null
     },
@@ -152,19 +76,127 @@
       "status": "down",
       "rtt_ms": null
     },
-    "c739cet.pl15.hollins.pics": {
+    "5889fet.es18.fenwould.pics": {
       "status": "down",
       "rtt_ms": null
     },
-    "52ca57t.fi25.corvelin.icu": {
+    "cf.0sm.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "9a7c6ct.msk5.hopnode.icu": {
+    "104.17.70.206": {
       "status": "down",
       "rtt_ms": null
     },
-    "55661dt.nl26.hopnode.icu": {
+    "172.66.40.229": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.0.172": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.117.219": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.19.192.197": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.145.43": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.151.178": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.153.209": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.67.89": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.19.34.37": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "icook.hk": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.139.169": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "4d4f0et.ee5.tidalnest.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13a9c6t.de3.brisbyne.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cu.090227.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.47.36": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "b5b930x.fi25.corvelin.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "59200et.es2.marrowby.pics": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ct.090227.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.137": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.25.240.209": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.hltv.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "e62810g.de38.lindqvist.icu": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "f490dex.de3.brisbyne.shop": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cu.877774.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.40.199": {
       "status": "down",
       "rtt_ms": null
     },
@@ -172,35 +204,19 @@
       "status": "down",
       "rtt_ms": null
     },
-    "45.15.179.48": {
+    "494bbfx.de38.lindqvist.icu": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.231.132": {
+    "time.is": {
       "status": "down",
       "rtt_ms": null
     },
-    "cf.meiqiu816.top": {
+    "www.musinsa.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "3ac64dg.msk5.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "55661dt.nl15.fenwould.pics": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "55661dt.nl15.hopnode.icu": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "5889fet.es18.fenwould.pics": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "55661dt.nl9.hopnode.icu": {
+    "e3b2d8x.ch1.h1clayd.click": {
       "status": "down",
       "rtt_ms": null
     }
