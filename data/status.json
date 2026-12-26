@@ -1,312 +1,356 @@
 {
-  "last_update": "2026-12-26T10:35:32.944929",
-  "total": 76,
-  "up": 76,
-  "down": 0,
+  "last_update": "2026-12-26T16:38:40.818388",
+  "total": 87,
+  "up": 0,
+  "down": 87,
   "results": {
-    "104.17.72.165": {
-      "status": "up",
-      "rtt_ms": 6.47
-    },
-    "104.18.45.170": {
-      "status": "up",
-      "rtt_ms": 6.54
-    },
-    "104.17.185.207": {
-      "status": "up",
-      "rtt_ms": 6.6
-    },
-    "162.159.152.69": {
-      "status": "up",
-      "rtt_ms": 8.69
-    },
-    "104.18.40.199": {
-      "status": "up",
-      "rtt_ms": 7.21
-    },
-    "104.16.180.112": {
-      "status": "up",
-      "rtt_ms": 6.32
-    },
-    "162.159.153.209": {
-      "status": "up",
-      "rtt_ms": 6.52
-    },
-    "104.16.117.219": {
-      "status": "up",
-      "rtt_ms": 6.47
-    },
-    "104.18.46.158": {
-      "status": "up",
-      "rtt_ms": 6.73
-    },
-    "104.17.134.117": {
-      "status": "up",
-      "rtt_ms": 6.37
+    "172.66.214.132": {
+      "status": "down",
+      "rtt_ms": null
     },
     "www.upwork.com": {
-      "status": "up",
-      "rtt_ms": 6.32
-    },
-    "104.25.244.43": {
-      "status": "up",
-      "rtt_ms": 7.01
-    },
-    "104.17.31.117": {
-      "status": "up",
-      "rtt_ms": 6.41
-    },
-    "104.25.251.142": {
-      "status": "up",
-      "rtt_ms": 7.35
-    },
-    "172.67.67.89": {
-      "status": "up",
-      "rtt_ms": 6.54
-    },
-    "time.is": {
-      "status": "up",
-      "rtt_ms": 6.22
-    },
-    "18.160.218.56": {
-      "status": "up",
-      "rtt_ms": 45.6
-    },
-    "t1.melodifypath.info": {
-      "status": "up",
-      "rtt_ms": 193.0
-    },
-    "thumbs.cdnbasket.com": {
-      "status": "up",
-      "rtt_ms": 166.0
-    },
-    "cmcc.090227.xyz": {
-      "status": "up",
-      "rtt_ms": 6.39
-    },
-    "104.19.149.171": {
-      "status": "up",
-      "rtt_ms": 6.24
-    },
-    "104.18.94.107": {
-      "status": "up",
-      "rtt_ms": 6.56
-    },
-    "172.64.145.58": {
-      "status": "up",
-      "rtt_ms": 6.49
-    },
-    "172.64.151.178": {
-      "status": "up",
-      "rtt_ms": 6.13
-    },
-    "162.159.152.81": {
-      "status": "up",
-      "rtt_ms": 6.82
-    },
-    "173.245.49.24": {
-      "status": "up",
-      "rtt_ms": 6.67
-    },
-    "www.fiverr.com": {
-      "status": "up",
-      "rtt_ms": 6.47
-    },
-    "104.18.37.154": {
-      "status": "up",
-      "rtt_ms": 6.19
-    },
-    "104.18.125.141": {
-      "status": "up",
-      "rtt_ms": 6.56
-    },
-    "www.digitalocean.com": {
-      "status": "up",
-      "rtt_ms": 6.14
-    },
-    "104.21.90.210": {
-      "status": "up",
-      "rtt_ms": 6.66
-    },
-    "xx.jimobenpao.com": {
-      "status": "up",
-      "rtt_ms": 6.54
-    },
-    "quasarzone.com": {
-      "status": "up",
-      "rtt_ms": 6.66
-    },
-    "icook.tw": {
-      "status": "up",
-      "rtt_ms": 6.75
-    },
-    "www.price.com.hk": {
-      "status": "up",
-      "rtt_ms": 6.39
-    },
-    "cdn.vkimages.io": {
-      "status": "up",
-      "rtt_ms": 163.0
-    },
-    "cfip.1323123.xyz": {
-      "status": "up",
-      "rtt_ms": 6.33
-    },
-    "cu.877774.xyz": {
-      "status": "up",
-      "rtt_ms": 6.17
-    },
-    "188.114.98.0": {
-      "status": "up",
-      "rtt_ms": 6.52
-    },
-    "cloudflare-ip.mofashi.ltd": {
-      "status": "up",
-      "rtt_ms": 6.49
+      "status": "down",
+      "rtt_ms": null
     },
     "104.18.99.69": {
-      "status": "up",
-      "rtt_ms": 7.13
+      "status": "down",
+      "rtt_ms": null
     },
-    "172.67.161.104": {
-      "status": "up",
-      "rtt_ms": 6.49
-    },
-    "188.114.99.137": {
-      "status": "up",
-      "rtt_ms": 6.4
-    },
-    "104.17.187.57": {
-      "status": "up",
-      "rtt_ms": 6.73
-    },
-    "104.17.136.107": {
-      "status": "up",
-      "rtt_ms": 6.51
-    },
-    "141.193.213.20": {
-      "status": "up",
-      "rtt_ms": 8.23
-    },
-    "188.164.248.18": {
-      "status": "up",
-      "rtt_ms": 6.86
-    },
-    "www.npmjs.com": {
-      "status": "up",
-      "rtt_ms": 6.29
-    },
-    "104.18.47.36": {
-      "status": "up",
-      "rtt_ms": 6.04
-    },
-    "104.21.83.94": {
-      "status": "up",
-      "rtt_ms": 6.14
-    },
-    "www.garmin.com": {
-      "status": "up",
-      "rtt_ms": 6.74
-    },
-    "104.17.157.168": {
-      "status": "up",
-      "rtt_ms": 6.35
-    },
-    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
-      "status": "up",
-      "rtt_ms": 6.23
-    },
-    "104.17.125.98": {
-      "status": "up",
-      "rtt_ms": 6.53
-    },
-    "104.25.240.209": {
-      "status": "up",
-      "rtt_ms": 6.22
-    },
-    "104.18.114.47": {
-      "status": "up",
-      "rtt_ms": 6.24
-    },
-    "www.wto.org": {
-      "status": "up",
-      "rtt_ms": 6.31
-    },
-    "188.114.97.6": {
-      "status": "up",
-      "rtt_ms": 6.87
+    "104.16.231.132": {
+      "status": "down",
+      "rtt_ms": null
     },
     "104.18.93.7": {
-      "status": "up",
-      "rtt_ms": 6.19
+      "status": "down",
+      "rtt_ms": null
     },
-    "172.66.0.118": {
-      "status": "up",
-      "rtt_ms": 6.48
+    "104.17.185.207": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "162.159.153.144": {
-      "status": "up",
-      "rtt_ms": 6.44
+    "104.17.72.165": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "104.17.139.125": {
-      "status": "up",
-      "rtt_ms": 6.52
+    "172.66.193.56": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "162.159.237.72": {
-      "status": "up",
-      "rtt_ms": 7.16
-    },
-    "172.64.152.138": {
-      "status": "up",
-      "rtt_ms": 6.32
-    },
-    "www.hubspot.com": {
-      "status": "up",
-      "rtt_ms": 6.01
-    },
-    "cdn.jsdelivr.net": {
-      "status": "up",
-      "rtt_ms": 6.4
+    "104.18.47.36": {
+      "status": "down",
+      "rtt_ms": null
     },
     "172.64.150.17": {
-      "status": "up",
-      "rtt_ms": 6.33
+      "status": "down",
+      "rtt_ms": null
     },
-    "104.17.189.171": {
-      "status": "up",
-      "rtt_ms": 6.67
+    "104.18.40.199": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "www.hltv.org": {
-      "status": "up",
-      "rtt_ms": 6.38
+    "104.18.46.158": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "www.musinsa.com": {
-      "status": "up",
-      "rtt_ms": 6.25
+    "162.159.152.69": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "104.19.34.37": {
-      "status": "up",
-      "rtt_ms": 6.62
+    "172.67.67.89": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "104.17.145.43": {
-      "status": "up",
-      "rtt_ms": 7.43
+    "104.16.117.219": {
+      "status": "down",
+      "rtt_ms": null
     },
-    "185.176.204.16": {
-      "status": "up",
-      "rtt_ms": 149.0
+    "quasarzone.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "timezone.mapviewing.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "time.is": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "35295cx.us8.h1clayd.click": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ct.090227.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.153.144": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.145.58": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.83.94": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.37.154": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.19.192.197": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.187.57": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "blog.cloudflare.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "lay-prairie-corporation-lines.trycloudflare.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.digitalocean.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.45.170": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.157.168": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.137": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.47.151": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.135.4": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "thumbs.cdnbasket.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "icook.hk": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.89.251": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "0592efg.us8.h1clayd.click": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.wto.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.94.107": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.139.169": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.20.118": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "173.245.49.24": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.164.248.18": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.136.107": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cdn.jsdelivr.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.37.57": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.180.112": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.25.251.142": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.139.125": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.19.151.219": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "new-releases.playlistday.com": {
+      "status": "down",
+      "rtt_ms": null
     },
     "104.25.245.106": {
-      "status": "up",
-      "rtt_ms": 6.68
+      "status": "down",
+      "rtt_ms": null
     },
-    "198.105.112.30": {
-      "status": "up",
-      "rtt_ms": 146.0
+    "104.18.125.141": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.pcmag.com": {
+      "status": "down",
+      "rtt_ms": null
     },
     "cf.0sm.com": {
-      "status": "up",
-      "rtt_ms": 6.09
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "136.148.172.228": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.153.209": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "bestcf.030101.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.hltv.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.31.117": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.74.177": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.134.117": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.152.138": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.145.43": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.159.162": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.garmin.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.90.210": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.npmjs.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.0.172": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.19.34.37": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.6": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "konkorium.ir": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.125.98": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.151.178": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cmcc.090227.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "xx.jimobenpao.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cfip.1323123.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.9.55": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.8.55": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.114.47": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.19.149.171": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "snapshots.videolanecloud.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cmcc.877774.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "04535dt.us8.h1clayd.click": {
+      "status": "down",
+      "rtt_ms": null
     }
   }
 }
