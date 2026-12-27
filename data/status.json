@@ -1,18 +1,10 @@
 {
-  "last_update": "2026-12-27T03:04:19.520528",
-  "total": 70,
+  "last_update": "2026-12-27T10:07:36.111987",
+  "total": 90,
   "up": 0,
-  "down": 70,
+  "down": 90,
   "results": {
-    "api.ferrin.uk": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.237.72": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.37.154": {
+    "162.159.153.144": {
       "status": "down",
       "rtt_ms": null
     },
@@ -20,167 +12,7 @@
       "status": "down",
       "rtt_ms": null
     },
-    "104.25.245.106": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "162.159.152.69": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "icook.hk": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.164.248.18": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.151.178": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.145.58": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "lay-prairie-corporation-lines.trycloudflare.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.153.144": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.152.81": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.70.206": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.40.199": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.136.107": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "bestcf.030101.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.150.17": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "news.zoom.us": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.125.141": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.digitalocean.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.152.138": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.153.209": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "144.31.2.26": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.145.110": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.94.238": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.37.57": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "31.77.56.117": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cdn.jsdelivr.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.25.244.43": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.83.94": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.34.37": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.pcmag.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.161.104": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.93.7": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "quasarzone.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.25.240.209": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "5852aax.pl7.fernpath.top": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cu.877774.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.31.117": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.99.69": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.66.214.132": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "blog.cloudflare.com": {
       "status": "down",
       "rtt_ms": null
     },
@@ -188,71 +20,11 @@
       "status": "down",
       "rtt_ms": null
     },
-    "162.159.141.215": {
+    "104.17.134.117": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.139.169": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.189.171": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.66.0.172": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.8.55": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.fiverr.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.hltv.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "xx.jimobenpao.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.npmjs.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cf.0sm.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cloudflare-ip.mofashi.ltd": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.135.4": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cmcc.877774.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "196.240.7.8": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.137": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "2.27.197.1": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.67.89": {
+    "104.19.151.219": {
       "status": "down",
       "rtt_ms": null
     },
@@ -260,15 +32,67 @@
       "status": "down",
       "rtt_ms": null
     },
-    "104.18.47.36": {
+    "188.114.97.3": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.19.149.171": {
+    "104.17.31.117": {
       "status": "down",
       "rtt_ms": null
     },
-    "185.253.118.245": {
+    "www.fiverr.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.89.251": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.npmjs.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "xx.jimobenpao.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.25.240.209": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.230.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.135.235.255": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.141.215": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.37.57": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "anecdotal-part.video-streams.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "sparkling-gadabout.quick-cdn.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "151.101.1.242": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.136.107": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.64.31.115": {
       "status": "down",
       "rtt_ms": null
     },
@@ -276,11 +100,267 @@
       "status": "down",
       "rtt_ms": null
     },
+    "104.17.187.57": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "173.245.49.24": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.99.69": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.25.244.43": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "31.58.87.229": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.40.199": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.19.149.171": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.digitalocean.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.wto.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.152.138": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "quasarzone.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "joyfuller-altruists.quick-cdn.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.speedtest.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "piracy-android.video-streams.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.83.94": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "icook.hk": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "lay-prairie-corporation-lines.trycloudflare.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "141.193.213.20": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.150.17": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.135.4": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "3.164.159.113": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "179.236.128.18": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.137": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "blog.cloudflare.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.pcmag.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.6": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.189.171": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "179.236.128.15": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.9.55": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "154.197.64.252": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.148.16": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.93.32.157": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "usa61.tcpnet.fun": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "konkorium.ir": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "imaginary-warren.video-streams.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.zzh9.cc.cd": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.153.209": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.139.169": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.37.154": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.231.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cdn.jsdelivr.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "185.228.82.104": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.131.5.138": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.152.53": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.164.248.18": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.193.56": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.0.118": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.0.172": {
+      "status": "down",
+      "rtt_ms": null
+    },
     "104.18.94.107": {
       "status": "down",
       "rtt_ms": null
     },
-    "www.garmin.com": {
+    "guessable-turnpikes.cdn-content.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "time.is": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "162.159.152.81": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.41.190": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "icook.tw": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ct.090227.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.125.141": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.74.177": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "www.upwork.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.93.7": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.139.125": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.25.245.106": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "adheres-scruple.quick-cdn.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.19.192.197": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.145.110": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "barbered-mattocks.video-streams.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cu.877774.xyz": {
       "status": "down",
       "rtt_ms": null
     }
