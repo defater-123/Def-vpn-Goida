@@ -1,348 +1,368 @@
 {
-  "last_update": "2026-12-27T21:11:27.545099",
-  "total": 85,
-  "up": 0,
-  "down": 85,
+  "last_update": "2026-12-28T00:59:06.324388",
+  "total": 90,
+  "up": 89,
+  "down": 1,
   "results": {
-    "104.21.80.43": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.136.107": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.83.94": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.164.248.18": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.87.80": {
-      "status": "down",
-      "rtt_ms": null
+    "104.18.46.158": {
+      "status": "up",
+      "rtt_ms": 6.04
     },
     "162.159.152.81": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.139.125": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "151.101.129.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.150.17": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.25.251.142": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.9.55": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.46.158": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.hltv.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.wto.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.shopify.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.pcmag.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.fiverr.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cu.877774.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.146.44": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "151.101.161.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.145.58": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.npmjs.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.137": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.134.117": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.31.117": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.94.107": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.31.27": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.67.89": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.101.139": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.8.55": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.upwork.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.90.210": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.173.68": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "icook.tw": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.94.238": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "sparkling-gadabout.quick-cdn.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.visa.com.hk": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.125.141": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.74.177": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.192.197": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.151.178": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.125.98": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.157.168": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "anecdotal-part.video-streams.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.180.112": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.89.251": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "imaginary-warren.video-streams.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.153.209": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.152.69": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.musinsa.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "joyfuller-altruists.quick-cdn.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.20.118": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "piracy-android.video-streams.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "xx.jimobenpao.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.159.162": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "2adcb5g.es2.marrowby.pics": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.37.154": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.152.138": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.25.240.209": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.145.43": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.hubspot.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "151.101.1.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.25.245.106": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "173.245.49.24": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.66.0.172": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "adheres-scruple.quick-cdn.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.174.68": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "barbered-mattocks.video-streams.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.price.com.hk": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.152.53": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "icook.hk": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.147.16": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.114.47": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.garmin.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "quasarzone.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.40.199": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.139.169": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.digitalocean.com": {
-      "status": "down",
-      "rtt_ms": null
+      "status": "up",
+      "rtt_ms": 5.94
     },
     "104.19.149.171": {
-      "status": "down",
-      "rtt_ms": null
+      "status": "up",
+      "rtt_ms": 6.17
+    },
+    "172.64.151.178": {
+      "status": "up",
+      "rtt_ms": 5.77
+    },
+    "162.159.141.215": {
+      "status": "up",
+      "rtt_ms": 6.32
+    },
+    "104.17.139.125": {
+      "status": "up",
+      "rtt_ms": 5.95
+    },
+    "188.114.98.0": {
+      "status": "up",
+      "rtt_ms": 6.37
+    },
+    "172.64.145.110": {
+      "status": "up",
+      "rtt_ms": 5.92
+    },
+    "104.25.240.209": {
+      "status": "up",
+      "rtt_ms": 6.15
+    },
+    "time.is": {
+      "status": "up",
+      "rtt_ms": 5.42
+    },
+    "lay-prairie-corporation-lines.trycloudflare.com": {
+      "status": "up",
+      "rtt_ms": 5.27
+    },
+    "quasarzone.com": {
+      "status": "up",
+      "rtt_ms": 5.86
+    },
+    "piracy-android.video-streams.org": {
+      "status": "up",
+      "rtt_ms": 6.35
+    },
+    "news.zoom.us": {
+      "status": "up",
+      "rtt_ms": 6.43
+    },
+    "cdn.jsdelivr.net": {
+      "status": "up",
+      "rtt_ms": 5.99
+    },
+    "joyfuller-altruists.quick-cdn.net": {
+      "status": "up",
+      "rtt_ms": 6.31
+    },
+    "193.111.204.137": {
+      "status": "up",
+      "rtt_ms": 179.0
+    },
+    "snapshots.videolanecloud.com": {
+      "status": "up",
+      "rtt_ms": 159.0
+    },
+    "2adcb5g.es2.marrowby.pics": {
+      "status": "up",
+      "rtt_ms": 176.0
+    },
+    "151.101.65.242": {
+      "status": "up",
+      "rtt_ms": 6.28
+    },
+    "141.193.213.20": {
+      "status": "up",
+      "rtt_ms": 6.57
+    },
+    "104.25.245.106": {
+      "status": "up",
+      "rtt_ms": 6.24
+    },
+    "104.17.185.207": {
+      "status": "up",
+      "rtt_ms": 5.81
+    },
+    "104.16.180.112": {
+      "status": "up",
+      "rtt_ms": 6.14
+    },
+    "172.67.67.89": {
+      "status": "up",
+      "rtt_ms": 5.87
+    },
+    "104.17.72.165": {
+      "status": "up",
+      "rtt_ms": 5.56
+    },
+    "104.18.9.55": {
+      "status": "up",
+      "rtt_ms": 5.69
+    },
+    "adheres-scruple.quick-cdn.net": {
+      "status": "up",
+      "rtt_ms": 6.34
+    },
+    "104.18.94.238": {
+      "status": "up",
+      "rtt_ms": 6.45
+    },
+    "104.18.99.69": {
+      "status": "up",
+      "rtt_ms": 6.3
+    },
+    "104.17.205.68": {
+      "status": "up",
+      "rtt_ms": 5.65
+    },
+    "140.248.145.242": {
+      "status": "up",
+      "rtt_ms": 47.4
+    },
+    "151.101.161.242": {
+      "status": "up",
+      "rtt_ms": 43.9
+    },
+    "guessable-turnpikes.cdn-content.com": {
+      "status": "up",
+      "rtt_ms": 6.32
+    },
+    "cu.877774.xyz": {
+      "status": "up",
+      "rtt_ms": 6.31
+    },
+    "cf.0sm.com": {
+      "status": "up",
+      "rtt_ms": 6.4
+    },
+    "timezone.mapviewing.com": {
+      "status": "up",
+      "rtt_ms": 167.0
     },
     "cloudflare-ip.mofashi.ltd": {
+      "status": "up",
+      "rtt_ms": 6.51
+    },
+    "104.25.251.142": {
+      "status": "up",
+      "rtt_ms": 6.21
+    },
+    "104.18.94.107": {
+      "status": "up",
+      "rtt_ms": 5.46
+    },
+    "104.18.40.199": {
+      "status": "up",
+      "rtt_ms": 5.89
+    },
+    "104.21.89.251": {
+      "status": "up",
+      "rtt_ms": 5.64
+    },
+    "www.npmjs.com": {
+      "status": "up",
+      "rtt_ms": 6.0
+    },
+    "162.159.152.69": {
+      "status": "up",
+      "rtt_ms": 6.04
+    },
+    "188.114.99.0": {
+      "status": "up",
+      "rtt_ms": 5.59
+    },
+    "www.upwork.com": {
+      "status": "up",
+      "rtt_ms": 5.75
+    },
+    "anecdotal-part.video-streams.org": {
+      "status": "up",
+      "rtt_ms": 6.3
+    },
+    "172.66.214.132": {
+      "status": "up",
+      "rtt_ms": 5.91
+    },
+    "104.21.87.80": {
+      "status": "up",
+      "rtt_ms": 5.85
+    },
+    "icook.hk": {
+      "status": "up",
+      "rtt_ms": 6.09
+    },
+    "177.3.254.154": {
+      "status": "up",
+      "rtt_ms": 159.0
+    },
+    "151.101.129.242": {
+      "status": "up",
+      "rtt_ms": 6.39
+    },
+    "104.21.83.94": {
+      "status": "up",
+      "rtt_ms": 5.69
+    },
+    "captions.cdnvideostatic.com": {
+      "status": "up",
+      "rtt_ms": 185.0
+    },
+    "sparkling-gadabout.quick-cdn.net": {
+      "status": "up",
+      "rtt_ms": 6.39
+    },
+    "104.25.244.43": {
+      "status": "up",
+      "rtt_ms": 5.94
+    },
+    "162.159.153.209": {
+      "status": "up",
+      "rtt_ms": 5.58
+    },
+    "188.114.99.137": {
+      "status": "up",
+      "rtt_ms": 6.15
+    },
+    "173.245.49.24": {
+      "status": "up",
+      "rtt_ms": 5.73
+    },
+    "162.159.153.144": {
+      "status": "up",
+      "rtt_ms": 6.32
+    },
+    "104.21.93.118": {
+      "status": "up",
+      "rtt_ms": 5.81
+    },
+    "barbered-mattocks.video-streams.org": {
+      "status": "up",
+      "rtt_ms": 6.31
+    },
+    "172.67.161.104": {
+      "status": "up",
+      "rtt_ms": 5.81
+    },
+    "xx.jimobenpao.com": {
+      "status": "up",
+      "rtt_ms": 6.14
+    },
+    "104.18.47.36": {
+      "status": "up",
+      "rtt_ms": 6.29
+    },
+    "172.67.74.177": {
+      "status": "up",
+      "rtt_ms": 6.05
+    },
+    "104.19.174.68": {
+      "status": "up",
+      "rtt_ms": 5.81
+    },
+    "bestcf.030101.xyz": {
+      "status": "up",
+      "rtt_ms": 5.72
+    },
+    "imaginary-warren.video-streams.org": {
+      "status": "up",
+      "rtt_ms": 6.29
+    },
+    "172.64.150.17": {
+      "status": "up",
+      "rtt_ms": 5.95
+    },
+    "e2a58ax.ch5.tidalnest.shop": {
       "status": "down",
       "rtt_ms": null
     },
-    "302fe5g.lv2.velvetoak.icu": {
-      "status": "down",
-      "rtt_ms": null
+    "104.19.34.37": {
+      "status": "up",
+      "rtt_ms": 6.18
+    },
+    "www.price.com.hk": {
+      "status": "up",
+      "rtt_ms": 6.17
+    },
+    "172.66.0.172": {
+      "status": "up",
+      "rtt_ms": 5.98
+    },
+    "www.fiverr.com": {
+      "status": "up",
+      "rtt_ms": 6.41
+    },
+    "172.64.152.138": {
+      "status": "up",
+      "rtt_ms": 6.26
+    },
+    "www.visa.com.hk": {
+      "status": "up",
+      "rtt_ms": 5.74
+    },
+    "188.114.97.6": {
+      "status": "up",
+      "rtt_ms": 6.82
+    },
+    "104.17.139.169": {
+      "status": "up",
+      "rtt_ms": 5.75
+    },
+    "104.17.134.117": {
+      "status": "up",
+      "rtt_ms": 5.88
+    },
+    "104.17.135.4": {
+      "status": "up",
+      "rtt_ms": 5.89
+    },
+    "172.66.1.211": {
+      "status": "up",
+      "rtt_ms": 6.15
+    },
+    "www.wto.org": {
+      "status": "up",
+      "rtt_ms": 5.55
+    },
+    "172.67.159.162": {
+      "status": "up",
+      "rtt_ms": 6.19
+    },
+    "104.18.37.154": {
+      "status": "up",
+      "rtt_ms": 5.83
+    },
+    "151.101.1.242": {
+      "status": "up",
+      "rtt_ms": 6.41
+    },
+    "104.21.90.210": {
+      "status": "up",
+      "rtt_ms": 6.02
+    },
+    "172.67.203.213": {
+      "status": "up",
+      "rtt_ms": 5.86
+    },
+    "api.ferrin.uk": {
+      "status": "up",
+      "rtt_ms": 142.0
+    },
+    "ct.090227.xyz": {
+      "status": "up",
+      "rtt_ms": 5.84
     }
   }
 }
