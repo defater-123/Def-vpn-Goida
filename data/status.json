@@ -1,18 +1,10 @@
 {
-  "last_update": "2026-12-29T16:50:53.733629",
-  "total": 23,
+  "last_update": "2026-12-29T22:29:56.301415",
+  "total": 11,
   "up": 0,
-  "down": 23,
+  "down": 11,
   "results": {
-    "52.84.150.167": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.144.67": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.247.113": {
+    "lay-prairie-corporation-lines.trycloudflare.com": {
       "status": "down",
       "rtt_ms": null
     },
@@ -20,39 +12,11 @@
       "status": "down",
       "rtt_ms": null
     },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
     "188.114.99.137": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.145.87": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.190.154": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.222.145": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "179.236.128.146": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "142.251.154.158": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "109.66.98.207": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cf.meiqiu816.top": {
       "status": "down",
       "rtt_ms": null
     },
@@ -60,7 +24,19 @@
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.101.44": {
+    "188.114.99.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "52.84.150.167": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "142.251.154.158": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13.33.53.42": {
       "status": "down",
       "rtt_ms": null
     },
@@ -68,31 +44,7 @@
       "status": "down",
       "rtt_ms": null
     },
-    "lay-prairie-corporation-lines.trycloudflare.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.12.19.163": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.231.132": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "prem-n1.go-cdn.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "43.254.164.112": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.159.162": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "196.240.5.37": {
+    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
       "status": "down",
       "rtt_ms": null
     }
