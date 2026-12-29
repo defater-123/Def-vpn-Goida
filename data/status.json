@@ -1,22 +1,10 @@
 {
-  "last_update": "2026-12-29T08:53:59.167815",
-  "total": 45,
+  "last_update": "2026-12-29T16:50:53.733629",
+  "total": 23,
   "up": 0,
-  "down": 45,
+  "down": 23,
   "results": {
-    "141.193.213.20": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "178.83.209.25": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "151.101.1.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.131.5.138": {
+    "52.84.150.167": {
       "status": "down",
       "rtt_ms": null
     },
@@ -24,143 +12,7 @@
       "status": "down",
       "rtt_ms": null
     },
-    "151.101.73.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "guessable-turnpikes.cdn-content.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.3": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "breezy-dawn-d413.pages.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "141.101.113.204": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.145.87": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.137": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.17.39": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "178.83.209.160": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "52.84.150.167": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.2.92": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "openai.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.83.14": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "151.101.21.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.159.194": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.12.19.163": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "154.197.64.252": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.1": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "85.192.29.175": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.218.155": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "199.232.153.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.190.154": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "140.248.145.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "178.83.209.7": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "151.101.193.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "piracy-android.video-streams.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.27.107.15": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cdn.664667.xyz": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.50.37": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "196.240.5.37": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "108.165.164.112": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "api.ferrin.uk": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "anecdotal-part.video-streams.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "saas.sin.fan": {
+    "172.67.247.113": {
       "status": "down",
       "rtt_ms": null
     },
@@ -168,19 +20,79 @@
       "status": "down",
       "rtt_ms": null
     },
-    "45.135.235.255": {
+    "188.114.99.137": {
       "status": "down",
       "rtt_ms": null
     },
-    "146.75.37.242": {
+    "172.64.145.87": {
       "status": "down",
       "rtt_ms": null
     },
-    "52.222.163.128": {
+    "104.19.190.154": {
       "status": "down",
       "rtt_ms": null
     },
-    "wallweb-europe1-feri.orkant.dev": {
+    "104.21.222.145": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "179.236.128.146": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "142.251.154.158": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "109.66.98.207": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cf.meiqiu816.top": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "api.ferrin.uk": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.101.44": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.230.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "lay-prairie-corporation-lines.trycloudflare.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.12.19.163": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.231.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "prem-n1.go-cdn.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "43.254.164.112": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.159.162": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "196.240.5.37": {
       "status": "down",
       "rtt_ms": null
     }
