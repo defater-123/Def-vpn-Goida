@@ -1,86 +1,14 @@
 {
-  "last_update": "2026-12-29T01:47:52.992730",
-  "total": 32,
+  "last_update": "2026-12-29T08:53:59.167815",
+  "total": 45,
   "up": 0,
-  "down": 32,
+  "down": 45,
   "results": {
-    "151.101.73.242": {
+    "141.193.213.20": {
       "status": "down",
       "rtt_ms": null
     },
-    "151.101.65.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.145.87": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "140.248.149.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "199.232.153.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.92.160.85": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "151.101.161.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "146.75.37.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "138.16.203.130": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.137": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "151.101.129.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.31.27": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "140.248.145.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "imaginary-warren.video-streams.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "guessable-turnpikes.cdn-content.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "wallweb-europe1-feri.orkant.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "adheres-scruple.quick-cdn.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "api.ferrin.uk": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "sparkling-gadabout.quick-cdn.net": {
+    "178.83.209.25": {
       "status": "down",
       "rtt_ms": null
     },
@@ -88,15 +16,7 @@
       "status": "down",
       "rtt_ms": null
     },
-    "196.240.5.37": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.1": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "179.236.129.29": {
+    "45.131.5.138": {
       "status": "down",
       "rtt_ms": null
     },
@@ -104,7 +24,59 @@
       "status": "down",
       "rtt_ms": null
     },
-    "109.66.98.207": {
+    "151.101.73.242": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "guessable-turnpikes.cdn-content.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "breezy-dawn-d413.pages.dev": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "141.101.113.204": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.145.87": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.137": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.19.17.39": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "178.83.209.160": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "52.84.150.167": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.2.92": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "openai.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.64.83.14": {
       "status": "down",
       "rtt_ms": null
     },
@@ -112,11 +84,47 @@
       "status": "down",
       "rtt_ms": null
     },
-    "lay-prairie-corporation-lines.trycloudflare.com": {
+    "172.64.159.194": {
       "status": "down",
       "rtt_ms": null
     },
-    "joyfuller-altruists.quick-cdn.net": {
+    "45.12.19.163": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "154.197.64.252": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.1": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "85.192.29.175": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.218.155": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "199.232.153.242": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.19.190.154": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "140.248.145.242": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "178.83.209.7": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "151.101.193.242": {
       "status": "down",
       "rtt_ms": null
     },
@@ -124,11 +132,55 @@
       "status": "down",
       "rtt_ms": null
     },
-    "barbered-mattocks.video-streams.org": {
+    "104.27.107.15": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cdn.664667.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.50.37": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "196.240.5.37": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "108.165.164.112": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "api.ferrin.uk": {
       "status": "down",
       "rtt_ms": null
     },
     "anecdotal-part.video-streams.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "saas.sin.fan": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.6": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.135.235.255": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "146.75.37.242": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "52.222.163.128": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "wallweb-europe1-feri.orkant.dev": {
       "status": "down",
       "rtt_ms": null
     }
