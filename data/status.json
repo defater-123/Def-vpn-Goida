@@ -1,10 +1,38 @@
 {
-  "last_update": "2026-12-30T10:01:13.420211",
-  "total": 31,
+  "last_update": "2026-12-30T17:38:44.221277",
+  "total": 12,
   "up": 0,
-  "down": 31,
+  "down": 12,
   "results": {
+    "104.18.2.92": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.159.162": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.137": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
     "13.33.53.50": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "159.246.55.74": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.6": {
       "status": "down",
       "rtt_ms": null
     },
@@ -16,115 +44,11 @@
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.74.134": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "192.144.19.51": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "13.33.53.47": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.137": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.70.228": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.2.92": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "13.33.53.42": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.159.162": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "media.lumenassets.top": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "194.156.26.13": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "13.33.53.51": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "konkorium.ir": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "de1.seliora.ru": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "rus.jokervpn.space": {
+    "app.mediarice.com": {
       "status": "down",
       "rtt_ms": null
     },
     "plcdn-a1.msemse.ru": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "13.33.53.44": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.156.147": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "199.232.211.52": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "84.21.189.167": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "82.148.239.201": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.66.69": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "embo.fedoraz.workers.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.0.87": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "13.33.53.41": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
       "status": "down",
       "rtt_ms": null
     }
