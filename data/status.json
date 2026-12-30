@@ -1,34 +1,18 @@
 {
-  "last_update": "2026-12-30T17:38:44.221277",
-  "total": 12,
+  "last_update": "2026-12-30T22:56:41.084226",
+  "total": 29,
   "up": 0,
-  "down": 12,
+  "down": 29,
   "results": {
-    "104.18.2.92": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.159.162": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.137": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "188.114.98.0": {
       "status": "down",
       "rtt_ms": null
     },
-    "13.33.53.50": {
+    "104.21.34.106": {
       "status": "down",
       "rtt_ms": null
     },
-    "159.246.55.74": {
+    "172.67.136.139": {
       "status": "down",
       "rtt_ms": null
     },
@@ -36,7 +20,59 @@
       "status": "down",
       "rtt_ms": null
     },
+    "104.16.230.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13.33.53.42": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "155.212.240.34": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.70.21": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cf.meiqiu816.top": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13.33.53.47": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.94.139": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.231.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.33.59": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.18.2.92": {
+      "status": "down",
+      "rtt_ms": null
+    },
     "104.21.46.87": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.6.186": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "192.144.19.236": {
       "status": "down",
       "rtt_ms": null
     },
@@ -44,7 +80,39 @@
       "status": "down",
       "rtt_ms": null
     },
-    "app.mediarice.com": {
+    "104.21.70.228": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13.33.53.51": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.96.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.137": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.217.117.24": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.159.162": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "192.144.19.35": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13.33.53.50": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "185.181.165.172": {
       "status": "down",
       "rtt_ms": null
     },
