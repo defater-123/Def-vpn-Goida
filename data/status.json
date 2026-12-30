@@ -1,18 +1,22 @@
 {
-  "last_update": "2026-12-29T22:29:56.301415",
-  "total": 11,
+  "last_update": "2026-12-30T02:54:19.120734",
+  "total": 30,
   "up": 0,
-  "down": 11,
+  "down": 30,
   "results": {
-    "lay-prairie-corporation-lines.trycloudflare.com": {
+    "104.21.6.186": {
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.97.6": {
+    "104.21.0.87": {
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.98.0": {
+    "news.zoom.us": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.156.147": {
       "status": "down",
       "rtt_ms": null
     },
@@ -20,15 +24,19 @@
       "status": "down",
       "rtt_ms": null
     },
-    "api.ferrin.uk": {
+    "506b696f-183f-4d4c-b381-06dc945a81ba.c65e104a-80a7-476b-baf1-cf753fec1eb7.byteprivatelink.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "188.114.99.0": {
+    "104.21.70.228": {
       "status": "down",
       "rtt_ms": null
     },
-    "52.84.150.167": {
+    "13.33.53.41": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "109.66.98.207": {
       "status": "down",
       "rtt_ms": null
     },
@@ -36,15 +44,83 @@
       "status": "down",
       "rtt_ms": null
     },
+    "104.21.0.1": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.231.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.6": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.46.87": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.97.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13.33.53.51": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "43.254.164.112": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13.33.53.50": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "939b68c9.metricdraft.tech": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.70.21": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.33.59": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13.33.53.47": {
+      "status": "down",
+      "rtt_ms": null
+    },
     "13.33.53.42": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.230.132": {
+    "82.41.188.67": {
       "status": "down",
       "rtt_ms": null
     },
     "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.159.162": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "52.84.150.167": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "fi-outgress.cdn.msemse.ru": {
       "status": "down",
       "rtt_ms": null
     }
