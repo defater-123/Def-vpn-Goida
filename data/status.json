@@ -1,62 +1,22 @@
 {
-  "last_update": "2026-12-31T03:16:10.446238",
-  "total": 22,
+  "last_update": "2026-12-31T11:19:47.484809",
+  "total": 16,
   "up": 0,
-  "down": 22,
+  "down": 16,
   "results": {
-    "r8.pythonmakemigreat.wiki": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "13.33.53.50": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.136.139": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.137": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.217.117.24": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.159.162": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "13.33.53.42": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.230.132": {
+    "37.233.80.106": {
       "status": "down",
       "rtt_ms": null
     },
-    "192.144.19.236": {
+    "82.148.239.211": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.21.0.87": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "192.144.19.35": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.46.87": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.0": {
+    "104.16.231.132": {
       "status": "down",
       "rtt_ms": null
     },
@@ -64,7 +24,35 @@
       "status": "down",
       "rtt_ms": null
     },
-    "13.33.53.51": {
+    "104.19.173.68": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.133.69": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "13.33.53.50": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.19.174.68": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "185.126.66.96": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.182.135": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.217.117.24": {
       "status": "down",
       "rtt_ms": null
     },
@@ -72,23 +60,11 @@
       "status": "down",
       "rtt_ms": null
     },
-    "news.zoom.us": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "cf.meiqiu816.top": {
+    "172.67.159.162": {
       "status": "down",
       "rtt_ms": null
     },
     "plcdn-a1.msemse.ru": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "92.113.151.201": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.6": {
       "status": "down",
       "rtt_ms": null
     }
