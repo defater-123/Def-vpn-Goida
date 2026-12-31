@@ -1,42 +1,26 @@
 {
-  "last_update": "2026-12-31T18:54:01.559829",
-  "total": 16,
+  "last_update": "2026-12-31T23:56:15.916958",
+  "total": 94,
   "up": 0,
-  "down": 16,
+  "down": 94,
   "results": {
-    "172.67.159.162": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.96.3": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "18.239.83.151": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.2.92": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.217.117.24": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.137": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "18.239.83.153": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "65.9.95.124": {
       "status": "down",
       "rtt_ms": null
     },
-    "18.239.83.209": {
+    "18.239.83.83": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "144.34.152.97": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.224.169.240": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "81.163.26.47": {
       "status": "down",
       "rtt_ms": null
     },
@@ -44,27 +28,355 @@
       "status": "down",
       "rtt_ms": null
     },
+    "ea47f944-tmm5c0-tv7dx2-py5w.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "69.8.134.189": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.194": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.66.40.229": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "89.208.255.196": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.192.207.238": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "23.27.245.207": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "85.192.27.156": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.178": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "38.246.235.82": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "89.125.124.52": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cf.meiqiu816.top": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "baf80640-tmm5c0-to0mym-z93q.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "38861941-tmm5c0-tvb36r-1qwom.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.224": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.66": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "47.77.194.87": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "4e3ff39f-tmm5c0-tr9h64-1f1f1.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.90": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.107": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "216.167.91.169": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "158.101.28.101": {
+      "status": "down",
+      "rtt_ms": null
+    },
     "18.239.83.215": {
       "status": "down",
       "rtt_ms": null
     },
-    "lay-prairie-corporation-lines.trycloudflare.com": {
+    "18.239.83.35": {
       "status": "down",
       "rtt_ms": null
     },
-    "arena-pl.lalibobi.online": {
+    "18.239.83.87": {
       "status": "down",
       "rtt_ms": null
     },
-    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
+    "198.104.121.78": {
       "status": "down",
       "rtt_ms": null
     },
-    "ww.fervian.ir": {
+    "23.95.56.67": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "218.38.146.249": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "71db9f3f-tmm5c0-tyn7s3-1q3dm.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "39c981a4-tmm5c0-u093mf-1mina.hk3.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.52": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cc4dd1da7e1a754534215f02fb9ba85d.5167482930.top": {
       "status": "down",
       "rtt_ms": null
     },
     "plcdn-a1.msemse.ru": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "185.126.66.103": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.68": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.143.234.187": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "96.45.185.54": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.153": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.73": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "64.83.63.197": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.136.139": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "64.83.31.233": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "198.44.32.35": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "10839548-tmm5c0-ttyyk7-1h0r9.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "204.152.208.75": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "166.88.33.87": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "cfcda062-tpneo0-u4ai7k-z7a1.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.137": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.94.139": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "3226c07a-tmm5c0-u093mf-1mina.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.26": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.104": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.230": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.227": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.151": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ddfd0b64-tmm5c0-u0aht1-1rz5s.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.231": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "154.44.15.208": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.209": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "d0f180c2-tmm5c0-tphvvu-gacy.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.233": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "0fd83b77-tmm5c0-tuklme-ueq.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.229": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "129.203.128.199": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.3": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.223.52.48": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.130": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "154.23.244.112": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.16.231.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.210": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.193": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "88f7008b-tmm5c0-tonrqx-1khwf.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "201.58.189.40": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.217.117.24": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "198.104.102.238": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.17.70.206": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "129.153.122.50": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "39.109.101.59": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "95.169.5.53": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "8175bce5-tmm5c0-tzzpok-1sllg.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "d83f22ac-tmm5c0-u10a65-1os43.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "108.165.140.148": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "3fd578bb-tpneo0-unh4sc-xm0q.nw4.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "node.139611.xyz": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "fc6ffc71-tmm5c0-ts3rye-mrtr.hk3.hyhuawei.com": {
       "status": "down",
       "rtt_ms": null
     }
