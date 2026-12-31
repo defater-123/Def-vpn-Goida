@@ -1,54 +1,22 @@
 {
-  "last_update": "2026-12-31T11:19:47.484809",
+  "last_update": "2026-12-31T18:54:01.559829",
   "total": 16,
   "up": 0,
   "down": 16,
   "results": {
-    "13.33.53.42": {
+    "172.67.159.162": {
       "status": "down",
       "rtt_ms": null
     },
-    "37.233.80.106": {
+    "188.114.96.3": {
       "status": "down",
       "rtt_ms": null
     },
-    "82.148.239.211": {
+    "18.239.83.151": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.231.132": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "13.33.53.47": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.173.68": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.133.69": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "13.33.53.50": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.174.68": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "185.126.66.96": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.182.135": {
+    "104.18.2.92": {
       "status": "down",
       "rtt_ms": null
     },
@@ -56,11 +24,43 @@
       "status": "down",
       "rtt_ms": null
     },
+    "188.114.99.137": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.153": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "65.9.95.124": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.209": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.154": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "18.239.83.215": {
+      "status": "down",
+      "rtt_ms": null
+    },
     "lay-prairie-corporation-lines.trycloudflare.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.159.162": {
+    "arena-pl.lalibobi.online": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ww.fervian.ir": {
       "status": "down",
       "rtt_ms": null
     },
