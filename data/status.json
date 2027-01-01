@@ -1,38 +1,10 @@
 {
-  "last_update": "2027-01-01T04:34:38.787043",
-  "total": 110,
+  "last_update": "2027-01-01T13:10:27.926841",
+  "total": 33,
   "up": 0,
-  "down": 110,
+  "down": 33,
   "results": {
-    "stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.33.45": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.147.178": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.205.65": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.66.47.45": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.158.225": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.17.39": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.32.142": {
+    "151.101.193.242": {
       "status": "down",
       "rtt_ms": null
     },
@@ -40,407 +12,127 @@
       "status": "down",
       "rtt_ms": null
     },
-    "epam.com": {
+    "146.75.29.242": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.145.145": {
+    "146.75.37.242": {
       "status": "down",
       "rtt_ms": null
     },
-    "154.197.64.252": {
+    "140.248.149.242": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.125.98": {
+    "185.126.66.103": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.144.104": {
+    "45.158.185.213": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.19.255.51": {
+    "146.75.117.242": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.18.35.86": {
+    "151.101.65.242": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.64.156.230": {
+    "192.144.19.35": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.221.237": {
+    "adheres-scruple.quick-cdn.net": {
       "status": "down",
       "rtt_ms": null
     },
-    "help1.digikala-aparat-zula.com": {
+    "x9f2.guiming.net": {
       "status": "down",
       "rtt_ms": null
     },
-    "sy.hhhhh.eu.org": {
+    "barbered-mattocks.video-streams.org": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.165.248": {
+    "grimness-backlogs.cdn-content.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.19.44.174": {
+    "fearfully-tilt.cdn-content.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.64.146.100": {
+    "bounded-crammed.video-streams.org": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.18.23": {
+    "guessable-turnpikes.cdn-content.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.16.219.230": {
+    "joyfuller-altruists.quick-cdn.net": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.180.238": {
+    "ghosts-spasm.quick-cdn.net": {
       "status": "down",
       "rtt_ms": null
     },
-    "8.39.125.124": {
+    "fi-343-0jyo.tunel-to-russia.site": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.18.40.171": {
+    "151.101.1.242": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.167.185": {
+    "192.144.19.236": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.64.150.248": {
+    "45.15.163.61": {
       "status": "down",
       "rtt_ms": null
     },
-    "14f7f5f0.mrbl69black.pages.dev": {
+    "37.233.80.106": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.19.47.188": {
+    "18.136.202.250": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.67.208.235": {
+    "151.101.129.242": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.18.0.1": {
+    "151.101.41.242": {
       "status": "down",
       "rtt_ms": null
     },
-    "46.202.30.193": {
+    "anecdotal-part.video-streams.org": {
       "status": "down",
       "rtt_ms": null
     },
-    "103.116.7.10": {
+    "minimize-evenness.cdn-content.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.20.5.93": {
+    "65.9.95.124": {
       "status": "down",
       "rtt_ms": null
     },
-    "www.visa.com.sg": {
+    "star0.kharabetam.de": {
       "status": "down",
       "rtt_ms": null
     },
-    "www.shopify.com": {
+    "piracy-android.video-streams.org": {
       "status": "down",
       "rtt_ms": null
     },
-    "ip13.shabkhosh.sbs": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.135.234": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.67.89": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.145.43": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.6": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "8.6.112.86": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.67.178": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.3.81": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.247.113": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.27.56.173": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.228.255": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "russia.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.47.140": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.75.172": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.251.179": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.250.250": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.24.225.89": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.getlucky.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "saas.sin.fan": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.74.214": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.147.34": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.24.30.89": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.1.1": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.144.240": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.155.135": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.66.0.172": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "8.6.112.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.149.225": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.79.160": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.26.2.138": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.73.135": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.26.14.111": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.154.131": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.148.234": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.24.154.5": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "190.93.245.187": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.244.34": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "23.227.38.74": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.148.111": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.59.172": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.25.0.1": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.178.140": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.12.229": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.66.0.118": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.130.234": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.97.3": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.132.208": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.229.239": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.45.195": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.20.28.233": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.66.44.211": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "super-union-c1de.tyjdt4yy.workers.dev": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "8.35.211.188": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.34.16": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "kozel.cc.cd": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.163.79": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.66.47.123": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "yd.2.hhhhh.eu.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.18.42.53": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.144.243": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.74.177": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.26.13.31": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "154.211.8.227": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.19.50.28": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.78.150": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.64.229.3": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.141.182": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.17.147.22": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "www.visa.com": {
+    "imaginary-warren.video-streams.org": {
       "status": "down",
       "rtt_ms": null
     }
