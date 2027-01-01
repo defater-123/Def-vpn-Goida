@@ -1,86 +1,10 @@
 {
-  "last_update": "2027-01-01T13:10:27.926841",
-  "total": 33,
+  "last_update": "2027-01-01T20:49:48.102452",
+  "total": 31,
   "up": 0,
-  "down": 33,
+  "down": 31,
   "results": {
-    "151.101.193.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "openai.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "146.75.29.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "146.75.37.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "140.248.149.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "185.126.66.103": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "45.158.185.213": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "146.75.117.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "151.101.65.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "192.144.19.35": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "adheres-scruple.quick-cdn.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "x9f2.guiming.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "barbered-mattocks.video-streams.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "grimness-backlogs.cdn-content.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "fearfully-tilt.cdn-content.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "bounded-crammed.video-streams.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "guessable-turnpikes.cdn-content.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "joyfuller-altruists.quick-cdn.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "ghosts-spasm.quick-cdn.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "fi-343-0jyo.tunel-to-russia.site": {
       "status": "down",
       "rtt_ms": null
     },
@@ -88,35 +12,31 @@
       "status": "down",
       "rtt_ms": null
     },
-    "192.144.19.236": {
+    "172.66.40.229": {
       "status": "down",
       "rtt_ms": null
     },
-    "45.15.163.61": {
+    "x9f2.guiming.net": {
       "status": "down",
       "rtt_ms": null
     },
-    "37.233.80.106": {
+    "adheres-scruple.quick-cdn.net": {
       "status": "down",
       "rtt_ms": null
     },
-    "18.136.202.250": {
+    "172.217.117.24": {
       "status": "down",
       "rtt_ms": null
     },
-    "151.101.129.242": {
+    "148.116.83.13": {
       "status": "down",
       "rtt_ms": null
     },
-    "151.101.41.242": {
+    "104.17.70.206": {
       "status": "down",
       "rtt_ms": null
     },
-    "anecdotal-part.video-streams.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "minimize-evenness.cdn-content.com": {
+    "172.67.159.162": {
       "status": "down",
       "rtt_ms": null
     },
@@ -124,7 +44,51 @@
       "status": "down",
       "rtt_ms": null
     },
+    "joyfuller-altruists.quick-cdn.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "imaginary-warren.video-streams.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "minimize-evenness.cdn-content.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "ghosts-spasm.quick-cdn.net": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "bounded-crammed.video-streams.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "anecdotal-part.video-streams.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "barbered-mattocks.video-streams.org": {
+      "status": "down",
+      "rtt_ms": null
+    },
     "star0.kharabetam.de": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "fi-343-0jyo.tunel-to-russia.site": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.98.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.137": {
       "status": "down",
       "rtt_ms": null
     },
@@ -132,7 +96,35 @@
       "status": "down",
       "rtt_ms": null
     },
-    "imaginary-warren.video-streams.org": {
+    "104.16.230.132": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "185.126.66.103": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "98.84.160.241": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.0": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "45.154.58.159": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "grimness-backlogs.cdn-content.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "2b5baf6a-tlsio0-typ01r-1p0be.hk3.hyhuawei.com": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "guessable-turnpikes.cdn-content.com": {
       "status": "down",
       "rtt_ms": null
     }
