@@ -1,94 +1,102 @@
 {
-  "last_update": "2027-01-02T08:30:48.768010",
-  "total": 22,
-  "up": 0,
-  "down": 22,
+  "last_update": "2027-01-02T15:49:10.968909",
+  "total": 24,
+  "up": 23,
+  "down": 1,
   "results": {
-    "172.217.117.24": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.21.155": {
-      "status": "down",
-      "rtt_ms": null
+    "188.114.99.137": {
+      "status": "up",
+      "rtt_ms": 6.32
     },
     "188.114.97.6": {
-      "status": "down",
-      "rtt_ms": null
+      "status": "up",
+      "rtt_ms": 10.4
     },
-    "104.21.46.87": {
-      "status": "down",
-      "rtt_ms": null
+    "188.114.97.7": {
+      "status": "up",
+      "rtt_ms": 10.9
     },
-    "172.67.159.162": {
-      "status": "down",
-      "rtt_ms": null
+    "adheres-scruple.quick-cdn.net": {
+      "status": "up",
+      "rtt_ms": 6.86
     },
-    "188.114.98.0": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "140.248.149.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.137": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "140.248.145.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "172.67.133.69": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.5.98": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "146.75.41.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "begof-qua3.shsshbssvsb.workers.dev": {
-      "status": "down",
-      "rtt_ms": null
+    "188.114.97.3": {
+      "status": "up",
+      "rtt_ms": 7.31
     },
     "joyfuller-altruists.quick-cdn.net": {
-      "status": "down",
-      "rtt_ms": null
+      "status": "up",
+      "rtt_ms": 7.94
     },
-    "lay-prairie-corporation-lines.trycloudflare.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "sos.v4.rnpteam.com": {
-      "status": "down",
-      "rtt_ms": null
+    "146.75.41.242": {
+      "status": "up",
+      "rtt_ms": 10.0
     },
     "anecdotal-part.video-streams.org": {
-      "status": "down",
-      "rtt_ms": null
+      "status": "up",
+      "rtt_ms": 7.13
     },
-    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
-      "status": "down",
-      "rtt_ms": null
+    "barbered-mattocks.video-streams.org": {
+      "status": "up",
+      "rtt_ms": 7.52
+    },
+    "piracy-android.video-streams.org": {
+      "status": "up",
+      "rtt_ms": 7.14
     },
     "cdn.id.supercell.com": {
-      "status": "down",
-      "rtt_ms": null
+      "status": "up",
+      "rtt_ms": 7.96
     },
-    "172.67.224.30": {
-      "status": "down",
-      "rtt_ms": null
+    "guessable-turnpikes.cdn-content.com": {
+      "status": "up",
+      "rtt_ms": 7.29
     },
-    "104.18.2.92": {
+    "140.248.145.242": {
+      "status": "up",
+      "rtt_ms": 47.7
+    },
+    "146.75.105.242": {
+      "status": "up",
+      "rtt_ms": 52.2
+    },
+    "44.199.198.59": {
+      "status": "up",
+      "rtt_ms": 56.1
+    },
+    "140.248.149.242": {
+      "status": "up",
+      "rtt_ms": 74.7
+    },
+    "794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com": {
+      "status": "up",
+      "rtt_ms": 189.0
+    },
+    "120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com": {
+      "status": "up",
+      "rtt_ms": 186.0
+    },
+    "fc6ffc71-tmm5c0-ts3rye-mrtr.hk3.hyhuawei.com": {
+      "status": "up",
+      "rtt_ms": 186.0
+    },
+    "172.67.192.1": {
+      "status": "up",
+      "rtt_ms": 6.52
+    },
+    "104.21.32.1": {
+      "status": "up",
+      "rtt_ms": 6.58
+    },
+    "help1.digikala-aparat-zula.com": {
+      "status": "up",
+      "rtt_ms": 6.44
+    },
+    "146.75.37.242": {
+      "status": "up",
+      "rtt_ms": 88.2
+    },
+    "150.251.142.80": {
       "status": "down",
       "rtt_ms": null
     }
