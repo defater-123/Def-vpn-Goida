@@ -1,30 +1,18 @@
 {
-  "last_update": "2027-01-02T01:44:38.484016",
-  "total": 38,
+  "last_update": "2027-01-02T08:30:48.768010",
+  "total": 22,
   "up": 0,
-  "down": 38,
+  "down": 22,
   "results": {
-    "104.16.231.132": {
+    "172.217.117.24": {
       "status": "down",
       "rtt_ms": null
     },
-    "140.248.145.242": {
+    "188.114.99.0": {
       "status": "down",
       "rtt_ms": null
     },
-    "167.234.214.197": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "151.101.21.242": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "153.70.230.18": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "188.114.99.137": {
+    "162.159.21.155": {
       "status": "down",
       "rtt_ms": null
     },
@@ -32,19 +20,43 @@
       "status": "down",
       "rtt_ms": null
     },
-    "3.125.192.203": {
+    "104.21.46.87": {
       "status": "down",
       "rtt_ms": null
     },
-    "185.126.66.103": {
+    "172.67.159.162": {
       "status": "down",
       "rtt_ms": null
     },
-    "7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com": {
+    "188.114.98.0": {
       "status": "down",
       "rtt_ms": null
     },
-    "09661312-tmm5c0-u1dafb-1ro8s.hk3.hyhuawei.com": {
+    "140.248.149.242": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "188.114.99.137": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "140.248.145.242": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "172.67.133.69": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "104.21.5.98": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "146.75.41.242": {
+      "status": "down",
+      "rtt_ms": null
+    },
+    "begof-qua3.shsshbssvsb.workers.dev": {
       "status": "down",
       "rtt_ms": null
     },
@@ -52,59 +64,11 @@
       "status": "down",
       "rtt_ms": null
     },
-    "fc6ffc71-tmm5c0-ts3rye-mrtr.hk3.hyhuawei.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "2d9b04d5-tlsio0-tuklme-ueq.hk3.hyhuawei.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "guessable-turnpikes.cdn-content.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "a63e96ac-tlsio0-twj07b-fm2v.hk3.hyhuawei.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
     "lay-prairie-corporation-lines.trycloudflare.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "cf.meiqiu816.top": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "barbered-mattocks.video-streams.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "65.9.95.124": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.21.46.87": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "104.16.230.132": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "83f84903-tmkao0-tqsp0c-1imi4.hk3.hyhuawei.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "39c48c32-tlsio0-trdynx-1rk9y.hk3.hyhuawei.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "39c981a4-tmm5c0-u093mf-1mina.hk3.hyhuawei.com": {
+    "sos.v4.rnpteam.com": {
       "status": "down",
       "rtt_ms": null
     },
@@ -112,47 +76,19 @@
       "status": "down",
       "rtt_ms": null
     },
-    "9969bb96-tmm5c0-twuk0i-1hzyr.hk3.hyhuawei.com": {
+    "relieved-alexia-voice-google-7eb68f94.koyeb.app": {
       "status": "down",
       "rtt_ms": null
     },
-    "f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com": {
+    "cdn.id.supercell.com": {
       "status": "down",
       "rtt_ms": null
     },
-    "104.17.70.206": {
+    "172.67.224.30": {
       "status": "down",
       "rtt_ms": null
     },
-    "172.66.40.229": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "162.159.141.236": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "imaginary-warren.video-streams.org": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "adheres-scruple.quick-cdn.net": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "bd452e87-tmm5c0-tv7dx2-py5w.hk3.hyhuawei.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "api24-normal-alisg.tiktokv.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "2b5baf6a-tlsio0-typ01r-1p0be.hk3.hyhuawei.com": {
-      "status": "down",
-      "rtt_ms": null
-    },
-    "piracy-android.video-streams.org": {
+    "104.18.2.92": {
       "status": "down",
       "rtt_ms": null
     }
